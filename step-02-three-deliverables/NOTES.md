@@ -44,10 +44,10 @@ I didn't take its points about the date, a currency symbol or Harbourline's reve
 ## Still to do myself
 
 (DRAFT note: tick each one only after doing it.)
-- [ ] Put the second AI's review back into `memo-rounds.md`, because the submission checklist needs it. The file now ends at Round 3.
-- [ ] Restore the clean `figures.csv`. Excel re-saved it with tabs and turned "1-30" into "30-Jan".
-- [ ] Work out the grand total and three ages by hand, and write them and every check result in `my-checks.md`.
-- [ ] Check that the sheet, the memo and the slides show the same total owed and overdue total.
-- [ ] Add how many hours the step took me.
-- [ ] Do the book's Check yourself round without AI help, and add my score in each exam domain.
-- [ ] Write my Reflection in my own words: what I learned, what was hard and how I got past it, and what I will learn next on my own.
+- [D] Put the second AI's review back into `memo-rounds.md`, because the submission checklist needs it. The file now ends at Round 3.
+- [D] Restore the clean `figures.csv`. Excel re-saved it with tabs and turned "1-30" into "30-Jan".
+- [D] Work out the grand total and three ages by hand, and write them and every check result in `my-checks.md`.
+- [D] Check that the sheet, the memo and the slides show the same total owed and overdue total.
+- [D] Add how many hours the step took me.
+- [D] Do the book's Check yourself round without AI help, and add my score in each exam domain.
+- [D] Write my Reflection in my own words: what I learned, what was hard and how I got past it, and what I will learn next on my own.
