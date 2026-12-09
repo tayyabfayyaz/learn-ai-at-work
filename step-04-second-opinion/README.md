@@ -2,7 +2,7 @@
 
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
-Work the way Nisha does in the book's first case. Claude drafts a Copperleaf memo for the bank and grades its own work in rounds against a goal you set, a second AI (ChatGPT, or a fresh Claude chat) reviews it as a second opinion, and you check every fact against Copperleaf's files before it is used. You see what each reviewer catches, and why the last check is always a person's.
+Work the way Nisha does in the book's first case. Claude drafts a Copperleaf memo for the bank and grades its own work in rounds against a goal you set, a second AI (ChatGPT, or a fresh Claude chat) reviews it as a second opinion, and you check every fact against Copperleaf's files before it is used. This is the Dr. Gilsdorf method in full. Last, you make the checked summary into a doc and save the PDF copy the bank would get. You see what each reviewer catches, and why the last check is always a person's.
 
 > 🍃 **Copperleaf's ask:** Copperleaf's bank wants a one-page summary of what customers owe before it renews the overdraft. Rosa wants it checked by more than one pair of eyes, and she will sign it only if every figure is right.
 
@@ -27,6 +27,17 @@ An AI can grade its own work, and each round usually makes the writing better. B
 
 A summary for a bank is exactly where this matters. A wrong figure there is not a typo: it is a false statement to a lender, signed by Rosa.
 
+### The Dr. Gilsdorf method
+
+Good writing is rewritten, many times, in small steps. Zia Khan, who leads this bootcamp, learned this from Dr. Gilsdorf, a business communication professor at Arizona State University, and calls this way of working with AI the **Dr. Gilsdorf method**: ask the best model you have to run the checks and grade your work, improve it a little, and repeat; then, as a last step, give it to a *different* AI for an independent review and bring that review back. Iteration is the key. The book describes it in [How the Panaversity team works, "How do we improve the work?"](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/how-the-panaversity-team-works/#how-do-we-improve-the-work), and Nisha's case is the same method at work. In this step you use it in full, and you use it on everything you write from now on.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/gilsdorf-method-dark.png">
+  <img src="../assets/gilsdorf-method-light.png" alt="Start with your draft. Ask the best AI you have to run the checks, such as every figure matching its source, and grade the work out of 10. Improve it in one small step, then check and grade again, and repeat until every check passes and the grade reaches 9.5. Then give the work to a different AI for an independent review, without the first AI's grades, paste that review back into your first AI, fix what is right and run the checks again. You check the facts and read every change before you commit it. A failed check always outweighs a grade." width="100%">
+</picture>
+
+> ⚠️ **A grade is an opinion, not a check.** An AI can give a high grade to a summary with a wrong number in it, and two AIs can disagree. The method makes writing clearer; it doesn't make facts true. You still check every figure yourself (see [Check it](#check-it)). And only share work with another AI company when you are allowed to: Copperleaf's files are made up, but at your own job, confidential content stays with the tools your organization has approved.
+
 ## What you will learn
 
 - How to set a goal and a grading guide before the AI writes, so a grade means something.
@@ -41,10 +52,12 @@ A summary for a bank is exactly where this matters. A wrong figure there is not 
 - `work/rounds.md`: each round's grade and what changed
 - `work/chatgpt-review.md`: the second opinion (from ChatGPT or a fresh Claude chat), and what you did with each point
 - `work/fact-check.md`: every figure and claim in the summary, its source, and whether you confirmed it
+- The doc **Bank summary** in Claude, made from your checked summary, and its PDF copy `work/bank-summary.pdf`, the version Rosa would sign
 - `NOTES.md`: your answers to the case's discussion questions, and what each reviewer caught
 
 ## Key concepts
 
+- **The Dr. Gilsdorf method:** improving a piece of work in many small rounds, by asking the best available AI to run the checks and grade it each time, and finishing with an independent review from a different AI.
 - **Goal:** what a finished piece of work must achieve, written before the work starts, so it can be graded.
 - **Round:** one cycle of draft, grade against the goal, and improve.
 - **Writer and reviewer:** two separate threads, one that writes and one that only grades, so the grader isn't marking its own work as it writes.
@@ -57,7 +70,7 @@ A summary for a bank is exactly where this matters. A wrong figure there is not 
 
 **1. Sync and ask for the writer thread.** Sync your fork and pull in GitHub Desktop. In your project's main chat, ask Claude to start a thread for this step called `Step 04 writer`, and to send instructions 2, 3 and 5 to it ([Finding things in the apps](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name) shows how).
 
-This step is the [Dr. Gilsdorf method](../step-02-three-deliverables/README.md#do-it-with-claude) from step 2 ([How the Panaversity team works](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/how-the-panaversity-team-works/#how-do-we-improve-the-work) in the book), done properly: a goal and grading guide written first, a separate reviewer thread that grades each round, and a second AI (ChatGPT) for the independent review at the end. Each round's grade goes in `work/rounds.md`.
+This step is the [Dr. Gilsdorf method](#the-dr-gilsdorf-method) done in full: a goal and grading guide written first, a separate reviewer thread that grades each round, and a second AI (ChatGPT) for the independent review at the end. Each round's grade goes in `work/rounds.md`.
 
 **2. Write the goal first.** Paste:
 
@@ -117,6 +130,13 @@ This is the human check. It comes last, and nobody else can do it.
 - [ ] **The largest exposure is right.** Find the customer with the largest balance in `figures.csv` yourself, and compare it with its limit in `customers.csv`.
 - [ ] **Nothing extra.** No figure or claim in the summary that you couldn't trace. Remove or fix any that you couldn't.
 - [ ] **Mark it.** At the end of `work/fact-check.md`, write "Checked by <your name>, <date>". Only now could Rosa sign.
+- [ ] **Make the bank's copy, and check it too.** As in step 02, a bank gets a fixed copy, not your working file. In your main chat, paste:
+
+  ```text
+  Make a doc called "Bank summary" from step-04-second-opinion/work/bank-summary.md, word for word, with no changes. Then save a PDF copy in step-04-second-opinion/work/bank-summary.pdf. Never commit or push.
+  ```
+
+  If saving into the folder fails, or you are on the free route, export the PDF from the doc yourself (the arrow beside its name, then **Export**) and move it into `work/`. Open the PDF and compare every figure with `work/fact-check.md`. If you change the summary later, check it again and save a new PDF.
 
 ## Practice questions
 
@@ -244,6 +264,7 @@ Do this last, after the checks and your notes. Every step ends this way: you, no
 - [ ] `work/bank-summary.md` and `work/rounds.md`, with no more than three rounds
 - [ ] `work/chatgpt-review.md`, the second opinion from ChatGPT or a fresh Claude chat, each point marked accepted, rejected or checked
 - [ ] `work/fact-check.md`, with every figure and claim traced
+- [ ] `work/bank-summary.pdf`, the PDF copy of your **Bank summary** doc, with the same figures as the checked summary
 - [ ] **Checked:** every figure and policy claim in the summary traced to its source by you
 - [ ] `NOTES.md`: your answers to the case's [questions for discussion](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-1-nishas-ai-team/questions-for-discussion/), and one thing each reviewer (Claude, the second reviewer, you) caught that the others didn't
 - [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)

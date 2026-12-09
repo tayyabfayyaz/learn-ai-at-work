@@ -364,23 +364,23 @@ Step 00's [Finding things in the apps](../step-00-readiness-check/README.md#find
 
 **Bootcamp:** [Step 01: Your First Whole Job](../step-01-first-whole-job) and [Step 02: One Job, Three Deliverables](../step-02-three-deliverables)
 
-**New words:** **brief**, the instructions for a whole job: the result wanted, the background, the form and the limits; **CSV file**, a spreadsheet saved as plain text; **Dr. Gilsdorf method**, improving work in small rounds toward 9.5 out of 10, where a failed check outweighs any grade; **invoice, payment, remittance**, explained in [Receivables in five minutes](../copperleaf/README.md#receivables-in-five-minutes).
+**New words:** **brief**, the instructions for a whole job: the result wanted, the background, the form and the limits; **CSV file**, a spreadsheet saved as plain text; **artifact**, a live sheet, doc or deck in Claude that you keep editing; **copy**, a file saved from an artifact, which doesn't change when the artifact does; **invoice, payment, remittance**, explained in [Receivables in five minutes](../copperleaf/README.md#receivables-in-five-minutes).
 
 **By the end of this class, you can:**
 
 - hand over a whole job in one brief and ask for the evidence behind each result
 - check every match and figure against the source files before anything is made from them
-- improve a memo in graded rounds, knowing that a failed check outweighs any grade
+- make a sheet, a doc and slides as artifacts, improve the doc yourself and with Claude, and save a copy of each once it is final
 
-**Deliverables:** `payment-matches.csv`, `summary-for-rosa.md` and `my-checks.md` (step 1); `figures.csv`, `aged-receivables.xlsx`, `overdue-memo.docx`, `monday-slides.pptx`, `memo-rounds.md` and `my-checks.md` (step 2).
+**Deliverables:** `payment-matches.csv`, `summary-for-rosa.md` and `my-checks.md` (step 1); `figures.csv`, the sheet, memo and slides artifacts with their copies `aged-receivables.xlsx`, `overdue-memo.docx` and `monday-slides.pptx`, and `my-checks.md` (step 2).
 
-**Description:** You open Copperleaf's payments and invoices yourself before asking anything, do two short warm-ups, then hand over the week's payment matching in one brief and ask for the evidence behind each match. In step 2 you settle and check the figures before any file is made, then improve the memo in graded rounds toward 9.5 out of 10. The checking you learn: trace each match and figure to the source files, and open every file the job made.
+**Description:** You open Copperleaf's payments and invoices yourself before asking anything, do two short warm-ups, then hand over the week's payment matching in one brief and ask for the evidence behind each match. In step 2 you settle and check the figures before anything is made, make the sheet, memo and slides as artifacts, improve the memo yourself and with Claude, and save a copy of each when it is final. The checking you learn: trace each match and figure to the source files, and open every file the job made.
 
 **In class:** all of step 1 (warm-up 5a, the whole job, the checks), and step 2 up to checking the figures (instructions 1 to 4).
 
-**At home:** warm-up 5b; step 2's sheet, memo rounds and slides; opening all three files and checking them.
+**At home:** warm-up 5b; step 2's sheet, memo and slides artifacts, improving the memo, saving and opening the copies, and checking them.
 
-**Claude plan:** free. Pro only for step 2's optional connector.
+**Claude plan:** free, with the sheet as a table in a doc. Pro for a real sheet with formulas and for step 2's optional connector.
 
 **Read before class 3** (at home; class 3 opens with a recall):
 
@@ -393,21 +393,21 @@ Step 00's [Finding things in the apps](../step-00-readiness-check/README.md#find
 
 **Bootcamp:** [Step 03: Behind the Screen](../step-03-behind-the-screen) and [Step 04: A Second Opinion and the Human Check](../step-04-second-opinion)
 
-**New words:** **instruction**, telling the AI what not to do, which it can still get wrong; **permission**, a setting that makes it unable to; **verification**, checking afterwards that it didn't; **scheduled task**, a job Claude runs at a set time without you; **second opinion**, a review by an AI that hasn't seen the first one's grades.
+**New words:** **instruction**, telling the AI what not to do, which it can still get wrong; **permission**, a setting that makes it unable to; **verification**, checking afterwards that it didn't; **scheduled task**, a job Claude runs at a set time without you; **second opinion**, a review by an AI that hasn't seen the first one's grades; **Dr. Gilsdorf method**, improving work in small rounds toward 9.5 out of 10, then a second AI's review, where a failed check outweighs any grade.
 
 **By the end of this class, you can:**
 
 - say which of a project's limits are instructions and which are permissions, and test one
 - schedule a run and check its record afterwards
-- get an independent review of a memo and still check every figure yourself
+- improve a summary in graded rounds with the Dr. Gilsdorf method, get an independent review, and still check every figure yourself
 
-**Deliverables:** `desk-sheet.md`, `reminder-list-run-1.md` and `run-check.md` (step 3); `goal.md`, `rounds.md`, `bank-summary.md` and `fact-check.md` (step 4).
+**Deliverables:** `desk-sheet.md`, `reminder-list-run-1.md` and `run-check.md` (step 3); `goal.md`, `rounds.md`, `bank-summary.md`, `fact-check.md` and `bank-summary.pdf` (step 4).
 
 **Description:** You lock down what the project can reach, add a second signature, test the lock, and schedule the reminder list to run without you. Then you write the goal before Claude drafts the bank memo, get a review from a fresh chat that hasn't seen the grades, and stop after three rounds. The checking you learn: a limit is real only once tested, and a second AI's opinion doesn't replace checking the figures.
 
 **In class:** step 3 instructions 1 to 7 (the lock, the second signature, the test, the desk sheet, the schedule), and step 4's writer and reviewer threads.
 
-**At home:** check that the scheduled run fired (step 3, instruction 8); finish step 4's rounds and the fact check.
+**At home:** check that the scheduled run fired (step 3, instruction 8); finish step 4's rounds, the fact check and the bank's PDF copy.
 
 **Claude plan:** Pro for the project settings and the scheduled run. Without Pro, the run is done by hand and marked simulated.
 
