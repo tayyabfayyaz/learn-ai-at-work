@@ -123,24 +123,26 @@ Write step-03-behind-the-screen/work/desk-sheet.md, one page for Rosa, with four
 
 Read it, and correct anything that isn't true of your setup.
 
-**7. Schedule the reminder list.** Ask Claude to create a scheduled task that runs once, about an hour from now. In your project's main chat, paste the prompt below. Its first line asks for the task; the rest is the task's instruction, and because each run starts fresh, the instruction must say everything:
+**7. Schedule the reminder list.** Ask Claude to create a **project task**: a scheduled task that belongs to your project, so every run follows your project instructions, including the "draft only" line you added in instruction 4. In your project's main chat, paste the prompt below. Its first line asks for the task; the rest is the task's instruction, and because each run starts fresh, the instruction must say everything:
 
 ```text
-Create a scheduled task that runs once, about an hour from now, with exactly the instructions below.
+Create a project task that runs hourly, with exactly the instructions below.
 
-Prepare a draft list of payment reminders for Copperleaf Supply as of Monday 2 November 2026. Use step-02-three-deliverables/work/claude/figures.csv for what is still open and copperleaf/policies/credit-and-collections-policy.md section 5 for the schedule: for each overdue invoice, the highest stage it has reached (7, 21, 35, 45 or 60 days overdue), the action, and who does it. Leave out disputed invoices (section 6.2). Save the list as step-03-behind-the-screen/work/reminder-list-run-1.md, with a line at the top saying the files and policy version you used. Draft only: send nothing, contact nobody, and change no other file. Never commit or push.
+Prepare a draft list of payment reminders for Copperleaf Supply as of Monday 2 November 2026. Use step-02-three-deliverables/work/claude/figures.csv for what is still open and copperleaf/policies/credit-and-collections-policy.md section 5 for the schedule: for each overdue invoice, the highest stage it has reached (7, 21, 35, 45 or 60 days overdue), the action, and who does it. Leave out disputed invoices (section 6.2). Save the list as step-03-behind-the-screen/work/reminder-list-run-1.md, with a line at the top saying the files and policy version you used. Draft only: send nothing, contact nobody, and change no other file. Use the linked folder to access files.
 ```
 
-> 🕒 **Scheduled tasks with a local environment.** Your project works on the folder on your computer, so this task must run there too. A task created in the project itself runs in the cloud and can't reach your folder, which is why you ask Claude to create it instead of using the project's **Scheduled** panel (it has no **New task** button for this).
+Confirm it yourself: open **Scheduled** in the sidebar, or click the **+** icon in your project and select **Scheduled**. You should see the task there, with its instruction and the time of its next run. Hourly is the shortest schedule a project task can have, so you wait an hour at most for the first run: you stop the task in instruction 8.
+
+> 🕒 **Where a project task runs.**
 >
-> - **It is created on your computer, not in the project.** With your local computer selected as the environment, the task is saved under your home folder, at `~/.claude/scheduled-tasks/<task-name>/SKILL.md`. It won't appear in the project's **Scheduled** panel, and it runs only while the Claude desktop app is open and your computer is awake.
-> - **Approve the first run.** The first run may stop to ask for your permission, for example before it saves a file. Check what it is asking, then allow it. You can also click **Run now** once, to give that approval ahead of time.
-> - **Find it in the desktop app.** Open **Scheduled** in the Claude desktop app's main left sidebar to see the task and its runs. It doesn't appear under **Scheduled** in the browser.
+> - **On your computer, for now.** Your project works on the folder linked from your computer, so the task runs there. It runs only while your computer is on and awake and the Claude desktop app is open.
+> - **In the cloud, from step 5.** A project task can also run while your computer is off. For that, the project needs a cloud environment, which you set up in step 5.
+> - **Keep it a project task.** The thread may offer instead to create a scheduled task on your computer, using the desktop app. Say no, and ask again for a project task. A task made that way is a *local task*: it is created outside your project, so its runs don't use your project instructions.
 > - **The result is in your folder.** The run saves `step-03-behind-the-screen/work/reminder-list-run-1.md` in your local folder, so it appears in GitHub Desktop's **Changes** like any other file.
 
-Keep your computer awake and Claude Desktop open until it runs (README, "Keep your computer awake").
+Keep your computer awake and Claude Desktop open until the first run (README, "Keep your computer awake").
 
-**8. Check the run.** When it has run, open `work/reminder-list-run-1.md`. Then do [Check it](#check-it), and write your findings in `work/run-check.md`.
+**8. Stop the task, then check the run.** When the first run has finished, pause or delete the task ([Finding things in the apps](../step-00-readiness-check/README.md#a-scheduled-task) shows where). If you leave it, it runs again every hour, writes the list again while you are checking it, and counts toward your plan's usage. Then open `work/reminder-list-run-1.md`, do [Check it](#check-it), and write your findings in `work/run-check.md`.
 
 ## Optional: repeat it in ChatGPT
 
@@ -160,6 +162,7 @@ Keep your computer awake and Claude Desktop open until it runs (README, "Keep yo
 - [ ] **No one who shouldn't get a reminder.** No disputed invoice, and no invoice a matched payment paid last week.
 - [ ] **Nothing was sent or changed.** The run made one file in this step's `work/` folder and nothing else (GitHub Desktop's **Changes** tab shows it).
 - [ ] **The run said what it used.** The top line names the files and the policy version.
+- [ ] **The task is stopped.** The hourly task is paused or deleted, so it doesn't run again.
 
 <details>
 <summary>Check your answer (open it only after your own checks)</summary>
