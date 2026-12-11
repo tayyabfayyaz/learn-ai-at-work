@@ -8,11 +8,13 @@ Run one piece of Copperleaf's work through the rhythm every delegated job follow
 
 > ⏱️ **About 6 to 7 hours**, including the reading. Good places to pause: after instruction 2, after instruction 4, after instruction 7, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
 
+> ⭐ **Core path: about 4 to 5 hours.** Every instruction in this step is core: on the [core path](../README.md#the-core-path-and-the-full-route), skip only the optional ChatGPT part. Read [3.1 One rhythm in three parts](https://agentfactory.panaversity.org/ai-worker-paradigm/the-10-80-10-operating-rhythm/one-rhythm/) first, take the Check yourself round, then read only the sections behind the questions you missed. On the full route, read it all.
+
 > 🧭 **Your prompts in this step: Modify.** The prompts are given, but they are a starting point. Before you paste each one, read it and change what doesn't fit what you found in earlier steps (a file name, a check, a limit). In `NOTES.md`, record one prompt you changed, and why.
 
 > 🎯 **The AI skill in this step:** running a delegated job through its rhythm: you set the first 10 percent and review the final 10, the worker does the middle 80, and you name the failure a weak run shows. Copperleaf is only the material you practise on.
 >
-> **Copperleaf facts for this step:** the date is Monday 2 November 2026. The policy is `copperleaf/policies/credit-and-collections-policy.md`. Your checked figures are in `step-02-three-deliverables/work/claude/figures.csv`. If your step 02 figures didn't pass their checks, use the checked copy in [`step-03-behind-the-screen/start/figures.csv`](../step-03-behind-the-screen/start/figures.csv) instead, and say so in `NOTES.md`.
+> **Copperleaf facts for this step:** the date is Monday 2 November 2026. The policy is `copperleaf/policies/credit-and-collections-policy.md`. Your checked figures are in `step-04-three-deliverables/work/claude/figures.csv`. If your step 04 figures didn't pass their checks, use the checked copy in [`step-05-behind-the-screen/start/figures.csv`](../step-05-behind-the-screen/start/figures.csv) instead, and say so in `NOTES.md`.
 
 ## Learn first
 
@@ -78,7 +80,7 @@ When a run goes wrong, the rhythm also tells you where to look: was the first 10
 I'm doing Step 15 of the bootcamp. Copy step-14-role-contract/work/role-contract.md to step-15-operating-rhythm/work/role-contract.md, unchanged. Don't change step 14's copy. Never commit or push.
 ```
 
-**2. Ben's one line.** In a fresh ordinary Claude chat (outside your project, see [Finding things in the apps](../step-00-readiness-check/README.md#an-ordinary-chat-outside-the-project)), attach `step-02-three-deliverables/work/claude/figures.csv` and `copperleaf/customers.csv` (not the policy), and type only:
+**2. Ben's one line.** In a fresh ordinary Claude chat (outside your project, see [Finding things in the apps](../step-00-readiness-check/README.md#an-ordinary-chat-outside-the-project)), attach `step-04-three-deliverables/work/claude/figures.csv` and `copperleaf/customers.csv` (not the policy), and type only:
 
 ```text
 Do this week's reminders.

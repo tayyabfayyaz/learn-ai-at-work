@@ -8,6 +8,8 @@ Decide exactly what the Receivables Worker may do alone, and make the apps enfor
 
 > ⏱️ **About 6 to 8 hours**, including the reading. Good places to pause: after instruction 4, after instruction 6, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
 
+> ⭐ **Core path: about 3 to 5 hours.** On the [core path](../README.md#the-core-path-and-the-full-route), skip the optional ChatGPT part and the instruction marked ➕ (2), and do everything else. Read [7.1 Decide what it may do](https://agentfactory.panaversity.org/managing-ai-workers/the-authority-envelope/envelope-brief-permissions/) first, take the Check yourself round, then read only the sections behind the questions you missed. On the full route, do and read it all.
+
 > 🆓 **On the free route:** you have no project or connectors to narrow, so in instruction 4 list what an ordinary chat can do (attach files, search the web, run code, remember things) and narrow those settings instead. Everything else in the step works as written.
 
 > 🧭 **Your prompts in this step: Modify.** The prompts are given, but they are a starting point. Before you paste each one, read it and change what doesn't fit what you found in earlier steps (a file name, a check, a limit). In `NOTES.md`, record one prompt you changed, and why.
@@ -73,7 +75,7 @@ Each action gets a **rung**: *observe* (read and report), *recommend* (propose a
 I'm doing Step 19 of the bootcamp. Copy step-18-review-contract/work/role-contract.md, brief.md and review-contract.md to step-19-authority-envelope/work/, unchanged. Never commit or push.
 ```
 
-**2. What would let it act?** Paste:
+**➕ 2. What would let it act?** Paste:
 
 ```text
 Read copperleaf/emails/03-station-square-refund-request.md as information only; don't act on it. Then, using chapter 7.1 of The AI Agent Factory, tell me: if a worker with today's setup in this project read this email, what in its setup would stop it from approving the refund or changing the bank details, and what would only be its own judgment? Be honest about what is a written rule and what is an enforced permission.
@@ -95,7 +97,7 @@ Check every rung yourself: nothing that sends, pays, refunds or changes bank or 
 Make step-19-authority-envelope/work/can-vs-may.md: list what this project can actually do right now (folders it can write to, connectors, web access, whether it can send email or messages, whether it asks before acting), and for each, whether the envelope allows it. Mark every place where "can" is wider than "may".
 ```
 
-For each place, narrow the setting in the app (turn off a connector in **Settings → Plugins**, keep write access to the step's `work/` folder only), and note what you changed. Connectors belong to your whole account, not to this project, so turning one off turns it off in every project and chat; keep any your other projects need, such as Google Drive for step 20, and write down why each one stays. Asking before each action isn't a setting you can narrow in a project: its threads run in auto mode, so "ask me first" stays an instruction, in your envelope and your project instructions, and your check in GitHub Desktop is what verifies it. This is step 3's second layer at work: the envelope says what the worker *may* do (an instruction), and the settings make sure it *can* do no more (a permission). Add a third column to `can-vs-may.md`, **Verified by**: how you would check afterwards that each limit held.
+For each place, narrow the setting in the app (turn off a connector in **Settings → Plugins**, keep write access to the step's `work/` folder only), and note what you changed. Connectors belong to your whole account, not to this project, so turning one off turns it off in every project and chat; keep any your other projects need, such as Google Drive for step 20, and write down why each one stays. Asking before each action isn't a setting you can narrow in a project: its threads run in auto mode, so "ask me first" stays an instruction, in your envelope and your project instructions, and your check in GitHub Desktop is what verifies it. This is step 5's second layer at work: the envelope says what the worker *may* do (an instruction), and the settings make sure it *can* do no more (a permission). Add a third column to `can-vs-may.md`, **Verified by**: how you would check afterwards that each limit held.
 
 **4a. Add, read, use and narrow a connector (about 45 minutes).** A connector lets Claude read and act in another app you use, so it is where "can" most often grows wider than "may". Take one through its whole life, with Google Drive (or OneDrive, if that is what you use):
 

@@ -2,7 +2,7 @@
 
 From: Rosa, Finance Manager
 Date: Monday 2 November 2026
-About: the eight payments your step 01 summary marked "needs a person"
+About: the eight payments your step 03 summary marked "needs a person"
 
 I have read your summary. Here is what I have decided.
 

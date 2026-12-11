@@ -8,13 +8,15 @@ Bring everything together on one real job, the way the book's Part II capstone d
 
 > ⏱️ **About 10 to 14 hours**, including the reading. Good places to pause: after instruction 3, after instruction 5, after instruction 7, and after the review. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later. Record the defence in one take.
 
+> ⭐ **Core path: about 9 to 13 hours.** Every instruction in this step is core: on the [core path](../README.md#the-core-path-and-the-full-route), skip only the optional ChatGPT part. Read [Part II: the part capstone](https://agentfactory.panaversity.org/managing-ai-workers/overview/#the-part-capstone) first, and the step's other lessons when an instruction needs them. On the full route, read it all.
+
 > 🆓 **On the free route:** run the job in a fresh chat with the brief, the envelope, the five concepts and the files the brief names attached, and say so in `audit-pack.md`. Without a ChatGPT run, write the transfer plan the portability part describes. The README's [evidence table](../README.md#what-counts-as-evidence-on-each-route) shows what each counts as.
 
 > 🧭 **Your prompts in this step: On your own.** Apart from copying your files forward, there are no prompts to copy. Each instruction gives the task and its checks; you write the prompt, run it and verify the result. Keep the prompts you wrote in `work/prompts.md`, because your defence shows one of them.
 
 > 🎯 **The AI skill in this step:** running one delegated job end to end, in the right order (brief, knowledge, envelope, review contract, run, review), and proving it from one page. Copperleaf is only the material you practise on.
 >
-> **Copperleaf facts for this step:** the date is Monday 2 November 2026. The policy is `copperleaf/policies/credit-and-collections-policy.md`. Your checked figures are in `step-02-three-deliverables/work/claude/figures.csv`. If your step 02 figures didn't pass their checks, use the checked copy in [`step-03-behind-the-screen/start/figures.csv`](../step-03-behind-the-screen/start/figures.csv) instead, and say so in `NOTES.md`.
+> **Copperleaf facts for this step:** the date is Monday 2 November 2026. The policy is `copperleaf/policies/credit-and-collections-policy.md`. Your checked figures are in `step-04-three-deliverables/work/claude/figures.csv`. If your step 04 figures didn't pass their checks, use the checked copy in [`step-05-behind-the-screen/start/figures.csv`](../step-05-behind-the-screen/start/figures.csv) instead, and say so in `NOTES.md`.
 
 ## Learn first
 

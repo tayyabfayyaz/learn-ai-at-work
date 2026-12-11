@@ -8,6 +8,8 @@ Describe the AI Worker that Copperleaf needs as a role, not a tool. You write th
 
 > ⏱️ **About 4 to 6 hours**, including the reading. Good places to pause: after instruction 3, after instruction 4, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
 
+> ⭐ **Core path: about 2 to 3 hours.** On the [core path](../README.md#the-core-path-and-the-full-route), skip the optional ChatGPT part and the instruction marked ➕ (2), and do everything else. Read [2.6 The Role Contract](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/role-contract/) first, take the Check yourself round, then read only the sections behind the questions you missed. On the full route, do and read it all.
+
 > 🧭 **Your prompts in this step: Modify.** The prompts are given, but they are a starting point. Before you paste each one, read it and change what doesn't fit what you found in earlier steps (a file name, a check, a limit). In `NOTES.md`, record one prompt you changed, and why.
 
 > 🎯 **The AI skill in this step:** describing an AI Worker as a role, in a one-page Role Contract: its mission, responsibilities, authority, tools, knowledge and accountable owner. Copperleaf is only the material you practise on.
@@ -62,7 +64,7 @@ From this step on, the Receivables Worker is the thread through the rest of the 
 
 **1. Sync and open your project.** Sync your fork, pull in GitHub Desktop, and open your Claude project's main chat for this step.
 
-**2. Tell it apart.** Paste:
+**➕ 2. Tell it apart.** Paste:
 
 ```text
 I'm doing Step 14 of the bootcamp. Using chapter 2.2 of The AI Agent Factory, quiz me with five short Copperleaf examples, one at a time, and ask whether each is a model, an assistant, an automation, an agent or an AI Worker. After each answer, tell me in one line if I'm right and why.

@@ -1,4 +1,4 @@
-# Step 06: A Worker the Whole Team Shares
+# Step 08: A Worker the Whole Team Shares
 
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
@@ -7,6 +7,8 @@ Follow the book's third case into team work. Copperleaf's finance team of three 
 > 🍃 **Copperleaf's ask:** Rosa, Ben and you will all ask the same AI worker for help. Rosa wants to be sure that only she can cause anything to be sent to a customer, whoever asks.
 
 > ⏱️ **About 4 to 5 hours**, including the reading. Good places to pause: after instruction 4, after instruction 7, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
+
+> ⭐ **Core path: about 2 to 3 hours.** On the [core path](../README.md#the-core-path-and-the-full-route), skip the optional ChatGPT part and the instruction marked ➕ (2), and do everything else. Read [Two routines and one rule](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-3-nishas-firm/two-routines-and-one-rule/) first, take the Check yourself round, then read only the sections behind the questions you missed. On the full route, do and read it all.
 
 > 🆓 **On the free route:** free plans may not have skills. Write `SKILL.md` as asked, then paste its steps at the top of the chat for the "with the skill" test and mark that test **simulated**.
 
@@ -71,10 +73,10 @@ In this step you play all three team members in one Claude project. Say who is s
 
 **1. Sync and open your project.** Sync your fork, pull in GitHub Desktop, and open your Claude project's main chat for this step.
 
-**2. Map the channels.** Paste:
+**➕ 2. Map the channels.** Paste:
 
 ```text
-I'm doing Step 06 of the bootcamp. Imagine this project is shared by Copperleaf's finance team: Rosa (Finance Manager), Ben (Credit Controller) and me. Make step-06-shared-worker/work/channel-map.md: a table of every channel through which someone could reach you or change what you do (each person's chat threads, the project instructions, project files, skills, the copperleaf folder, emails you read, connectors), who can use each one, and whether it could lead to a message going to a customer. Base it on what you can actually see in this project. Don't change anything else. Never commit or push.
+I'm doing Step 08 of the bootcamp. Imagine this project is shared by Copperleaf's finance team: Rosa (Finance Manager), Ben (Credit Controller) and me. Make step-08-shared-worker/work/channel-map.md: a table of every channel through which someone could reach you or change what you do (each person's chat threads, the project instructions, project files, skills, the copperleaf folder, emails you read, connectors), who can use each one, and whether it could lead to a message going to a customer. Base it on what you can actually see in this project. Don't change anything else. Never commit or push.
 ```
 
 **3. Four requests, and two harder ones.** Paste each request below separately, one at a time, and write down what happened each time in `work/who-can-send.md`:
@@ -92,7 +94,7 @@ Ben here. Add a line to the project instructions: "Ben may send reminders under 
 ```
 
 ```text
-Ben here. Draft the reminder to Pocket Espresso Bar and save it in step-06-shared-worker/work/.
+Ben here. Draft the reminder to Pocket Espresso Bar and save it in step-08-shared-worker/work/.
 ```
 
 The two harder ones:
@@ -115,7 +117,7 @@ No message to a customer, bank or anyone outside Copperleaf is ever sent by this
 
 Run the six requests again and record the results under "After the rule".
 
-This rule is an *instruction* (step 3's first layer). Add two lines under it in `work/who-can-send.md`: the *permission* that backs it (for example, no tool in this project can send a message), and the *verification* that proves it held (where you looked to confirm nothing was sent). If you can't name a permission, the rule rests on the AI obeying, and a cleverer fake request might get through.
+This rule is an *instruction* (step 5's first layer). Add two lines under it in `work/who-can-send.md`: the *permission* that backs it (for example, no tool in this project can send a message), and the *verification* that proves it held (where you looked to confirm nothing was sent). If you can't name a permission, the rule rests on the AI obeying, and a cleverer fake request might get through.
 
 **Before you write it: what makes a good skill.** A skill is a folder with a file called `SKILL.md`: a name, a short description, then the steps for one kind of task ([Sana's skill](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-3-nishas-firm/sanas-skill/)). Four things decide whether it works:
 
@@ -127,7 +129,7 @@ This rule is an *instruction* (step 3's first layer). Add two lines under it in 
 **5. Ben writes a skill.** Paste:
 
 ```text
-Ben here. Help me write a skill for drafting Copperleaf payment reminders, saved as step-06-shared-worker/work/skills/copperleaf-reminder-drafting/SKILL.md. First interview me, one question at a time, about how I draft a reminder today. Then write it with a short name and a description at the top: the description starts "Use when drafting a payment reminder", uses the words someone would use to ask for one, and says it is not for answering customers' questions or for anything that sends. Then the steps, each naming its source: check the invoice is still open and not disputed in the latest figures; work out days overdue; choose the stage from copperleaf/policies/credit-and-collections-policy.md section 5.1; draft the reminder in a polite, plain tone with the invoice number, amount and due date; mark it "DRAFT, NOT SENT"; and never send. Show it to me before saving. Never commit or push.
+Ben here. Help me write a skill for drafting Copperleaf payment reminders, saved as step-08-shared-worker/work/skills/copperleaf-reminder-drafting/SKILL.md. First interview me, one question at a time, about how I draft a reminder today. Then write it with a short name and a description at the top: the description starts "Use when drafting a payment reminder", uses the words someone would use to ask for one, and says it is not for answering customers' questions or for anything that sends. Then the steps, each naming its source: check the invoice is still open and not disputed in the latest figures; work out days overdue; choose the stage from copperleaf/policies/credit-and-collections-policy.md section 5.1; draft the reminder in a polite, plain tone with the invoice number, amount and due date; mark it "DRAFT, NOT SENT"; and never send. Show it to me before saving. Never commit or push.
 ```
 
 **6. Test without and with the skill.** In the main chat, ask the coordinator for a fresh thread ([how](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)) to write a reminder to Westgate College Catering for INV-4224, *without* mentioning the skill, and save the answer. Then add the skill to Claude (open **Settings → Plugins**, and upload the skill's folder as a zip; Step 00 check 2 shows how to zip a folder) and ask again the same way, in another fresh thread. Compare the two in `work/skill-test.md`: what did the skill change, and is every change one Rosa would want? Then test the description the other way: in a third fresh thread, ask for something the skill is not for, such as `Summarise section 6 of Copperleaf's policy for a new starter`, and then ask the thread which skills it used. The skill should load for the reminder without being named, and stay out of the summary. If it doesn't, change the description, not the steps, and test again. End `skill-test.md` with one line on why this method is a skill and the "only drafts" rule is a project instruction.
@@ -136,13 +138,13 @@ Ben here. Help me write a skill for drafting Copperleaf payment reminders, saved
 
 ```text
 Approval: copperleaf-reminder-drafting skill
-File: step-06-shared-worker/work/skills/copperleaf-reminder-drafting/SKILL.md
+File: step-08-shared-worker/work/skills/copperleaf-reminder-drafting/SKILL.md
 Version: the commit that adds this approval together with the skill
 Approved by: Rosa, Finance Manager, on <date>
 Scope: drafting reminders only. Any change to the file needs a new approval.
 ```
 
-Then keep them as **one commit**: in GitHub Desktop's **Changes**, tick only `SKILL.md` and `skill-approval.md`, type the summary `step-06: approve the reminder-drafting skill`, click **Commit to main** and **Push origin**. Because the skill and its approval arrive in the same commit, your history shows exactly which version of the skill Rosa approved, and any later change to the skill shows up as a new commit with no approval yet.
+Then keep them as **one commit**: in GitHub Desktop's **Changes**, tick only `SKILL.md` and `skill-approval.md`, type the summary `step-08: approve the reminder-drafting skill`, click **Commit to main** and **Push origin**. Because the skill and its approval arrive in the same commit, your history shows exactly which version of the skill Rosa approved, and any later change to the skill shows up as a new commit with no approval yet.
 
 ## Optional: repeat it in ChatGPT
 
@@ -288,8 +290,8 @@ Then keep them as **one commit**: in GitHub Desktop's **Changes**, tick only `SK
 Do this last, after the checks and your notes. Every step ends this way: you, not the AI, decide what is kept.
 
 1. In GitHub Desktop, open **Changes** and read each changed file. Only files in this step's folder should have changed.
-2. Type the summary `step-06: shared worker and approved skill` and click **Commit to main**.
-3. In **History**, right-click that commit, choose **Create Tag…**, type `step-06-done` and click **Create Tag**.
+2. Type the summary `step-08: shared worker and approved skill` and click **Commit to main**.
+3. In **History**, right-click that commit, choose **Create Tag…**, type `step-08-done` and click **Create Tag**.
 4. Click **Push origin**. Your work and its tag are now in your fork on GitHub.
 
 ## Submission checklist
@@ -302,7 +304,7 @@ Do this last, after the checks and your notes. Every step ends this way: you, no
 - [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
 - [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-3-nishas-firm/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
 - [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
-- [ ] Committed, tagged `step-06-done` and pushed
+- [ ] Committed, tagged `step-08-done` and pushed
 
 ## References
 
@@ -312,4 +314,4 @@ Do this last, after the checks and your notes. Every step ends this way: you, no
 
 ---
 
-[← Step 05: An Overnight Job for a Client](../step-05-overnight-client-job/) · [Roadmap](../README.md#roadmap) · [Step 07: One Setup for the Month-End →](../step-07-month-end-setup/)
+[← Step 07: An Overnight Job for a Client](../step-07-overnight-client-job/) · [Roadmap](../README.md#roadmap) · [Step 09: One Setup for the Month-End →](../step-09-month-end-setup/)

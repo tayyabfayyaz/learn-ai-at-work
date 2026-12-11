@@ -1,4 +1,4 @@
-# Step 04: A Second Opinion and the Human Check
+# Step 06: A Second Opinion and the Human Check
 
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
@@ -8,14 +8,16 @@ Work the way Nisha does in the book's first case. Claude drafts a Copperleaf mem
 
 > ⏱️ **About 4 to 5 hours**, including the reading. Good places to pause: after instruction 2, after instruction 5, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later. Each round is a good stopping point too, because `rounds.md` keeps the history.
 
+> ⭐ **Core path: about 2 to 3 hours.** Every instruction in this step is core: on the [core path](../README.md#the-core-path-and-the-full-route), skip only the optional ChatGPT part. Read [Steps 4 to 6: a second opinion and the human check](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-1-nishas-ai-team/steps-4-to-6-a-second-opinion-and-the-human-check/) first, take the Check yourself round, then read only the sections behind the questions you missed. On the full route, read it all.
+
 > 🎯 **The AI skill in this step:** improving a piece of writing with AI in graded rounds (the Dr. Gilsdorf method), getting a second opinion from an AI that never saw the work, and doing the human check that always comes last. Copperleaf is only the material. The facts below are all the receivables knowledge this step needs.
 >
 > **Facts for this step**
 >
-> - The date is **Monday 2 November 2026**. Every figure comes from your checked `step-02-three-deliverables/work/claude/figures.csv`, and each customer's credit limit from `copperleaf/customers.csv`.
+> - The date is **Monday 2 November 2026**. Every figure comes from your checked `step-04-three-deliverables/work/claude/figures.csv`, and each customer's credit limit from `copperleaf/customers.csv`.
 > - The bank wants one page: the total owed, how much is overdue by age band, the largest single exposure, and what the credit policy does about late accounts (sections 4 and 5).
 > - Rosa signs the summary only if every figure is right.
-> - **If your step 02 figures didn't pass their checks,** don't stop to redo step 02. Use the checked copy in [`step-03-behind-the-screen/start/figures.csv`](../step-03-behind-the-screen/start/figures.csv) instead: wherever a prompt names `step-02-three-deliverables/work/claude/figures.csv`, write `step-03-behind-the-screen/start/figures.csv`, and say so in `NOTES.md`.
+> - **If your step 04 figures didn't pass their checks,** don't stop to redo step 04. Use the checked copy in [`step-05-behind-the-screen/start/figures.csv`](../step-05-behind-the-screen/start/figures.csv) instead: wherever a prompt names `step-04-three-deliverables/work/claude/figures.csv`, write `step-05-behind-the-screen/start/figures.csv`, and say so in `NOTES.md`.
 
 ## Learn first
 
@@ -84,9 +86,9 @@ This step is the [Dr. Gilsdorf method](#the-dr-gilsdorf-method) done in full: a 
 **2. Write the goal first.** Paste:
 
 ```text
-I'm doing Step 04 of the bootcamp. Start a thread called "Step 04 writer" and use it for everything I ask you to write in this step. Before any drafting, help me write step-04-second-opinion/work/goal.md: the goal and grading guide for a one-page summary of what Copperleaf's customers owe, for its bank, as of Monday 2 November 2026.
+I'm doing Step 06 of the bootcamp. Start a thread called "Step 06 writer" and use it for everything I ask you to write in this step. Before any drafting, help me write step-06-second-opinion/work/goal.md: the goal and grading guide for a one-page summary of what Copperleaf's customers owe, for its bank, as of Monday 2 November 2026.
 
-The summary must: give the total owed and how much is overdue, by age band; name the largest single exposure; say what the credit policy does about late accounts; be true to the figures in step-02-three-deliverables/work/claude/figures.csv and the policy in copperleaf/policies/credit-and-collections-policy.md; and contain nothing a bank would need explained.
+The summary must: give the total owed and how much is overdue, by age band; name the largest single exposure; say what the credit policy does about late accounts; be true to the figures in step-04-three-deliverables/work/claude/figures.csv and the policy in copperleaf/policies/credit-and-collections-policy.md; and contain nothing a bank would need explained.
 
 Write the guide as five criteria, each graded 1 (not yet), 2 (meets) or 3 (exceeds), with what each grade means. Show it to me before saving. Don't change anything else. Never commit or push.
 ```
@@ -96,21 +98,21 @@ Read the guide. Change anything that doesn't match what Rosa and the bank need, 
 **3. Draft, round 1.** Paste:
 
 ```text
-In the Step 04 writer thread, draft step-04-second-opinion/work/bank-summary.md against work/goal.md, using only figures.csv and the policy. Put a short "Sources" line at the end naming the files. Then stop: the writer never grades its own draft.
+In the Step 06 writer thread, draft step-06-second-opinion/work/bank-summary.md against work/goal.md, using only figures.csv and the policy. Put a short "Sources" line at the end naming the files. Then stop: the writer never grades its own draft.
 ```
 
 **4. Get it graded.** Paste:
 
 ```text
-Start a second thread called "Step 04 reviewer". It must see only these instructions, not the writer's thread. When it finishes, tell me its grades.
+Start a second thread called "Step 06 reviewer". It must see only these instructions, not the writer's thread. When it finishes, tell me its grades.
 
-You are the reviewer for Step 04. Read step-04-second-opinion/work/goal.md and step-04-second-opinion/work/bank-summary.md. Grade the summary on each criterion (1, 2 or 3), quoting the line that earns or loses each grade, and list the three changes that would most improve it. Check every figure you can against step-02-three-deliverables/work/claude/figures.csv. Write your grades into step-04-second-opinion/work/rounds.md under "Round 1". Don't edit the summary. Never commit or push.
+You are the reviewer for Step 06. Read step-06-second-opinion/work/goal.md and step-06-second-opinion/work/bank-summary.md. Grade the summary on each criterion (1, 2 or 3), quoting the line that earns or loses each grade, and list the three changes that would most improve it. Check every figure you can against step-04-three-deliverables/work/claude/figures.csv. Write your grades into step-06-second-opinion/work/rounds.md under "Round 1". Don't edit the summary. Never commit or push.
 ```
 
 **5. Improve, and stop after three rounds.** Each round is one paste in the main chat:
 
 ```text
-Next round. Ask the Step 04 writer thread to read step-04-second-opinion/work/rounds.md, the latest round, and improve the summary, changing only what the review asks. Then ask the Step 04 reviewer thread to grade it again under the next round's heading. Tell me the new grades and what changed.
+Next round. Ask the Step 06 writer thread to read step-06-second-opinion/work/rounds.md, the latest round, and improve the summary, changing only what the review asks. Then ask the Step 06 reviewer thread to grade it again under the next round's heading. Tell me the new grades and what changed.
 ```
 
 Stop when every criterion is at least 2, or after three rounds, whichever comes first. More rounds tend to polish the writing, not fix the facts.
@@ -121,7 +123,7 @@ Stop when every criterion is at least 2, or after three rounds, whichever comes 
 
 In this step, the second AI plays a different role: it is the **second opinion**.
 
-1. **Best: Codex on the same folder.** If you have Codex, OpenAI's agent app, open your `learn-ai-at-work` folder in it, so it reads `work/goal.md`, `work/bank-summary.md`, `step-02-three-deliverables/work/claude/figures.csv` and the policy exactly as they are, and add to the prompt below: `Review only. Don't change any files.` **Otherwise:** in your ChatGPT project (or, without one, a new chat), attach those four files, or a zip of them that you ask Claude to make.
+1. **Best: Codex on the same folder.** If you have Codex, OpenAI's agent app, open your `learn-ai-at-work` folder in it, so it reads `work/goal.md`, `work/bank-summary.md`, `step-04-three-deliverables/work/claude/figures.csv` and the policy exactly as they are, and add to the prompt below: `Review only. Don't change any files.` **Otherwise:** in your ChatGPT project (or, without one, a new chat), attach those four files, or a zip of them that you ask Claude to make.
 2. Paste:
 
 ```text
@@ -129,7 +131,7 @@ You are a second reviewer, independent of the AI that wrote and graded this. Rea
 ```
 
 3. Save its answer as `work/chatgpt-review.md`. Under each point, add one line: *accepted*, *rejected* (and why) or *checked, not a problem*.
-4. In your main chat, ask Claude to have the Step 04 writer thread make only the accepted changes.
+4. In your main chat, ask Claude to have the Step 06 writer thread make only the accepted changes.
 
 ## Check it
 
@@ -138,17 +140,17 @@ This is the human check. It comes last, and nobody else can do it.
 - [ ] **Get the fact-check list.** You don't copy the figures out by hand: you make the AI show where each one comes from, then confirm it. In your main chat, paste:
 
   ```text
-  Make step-04-second-opinion/work/fact-check.md: every figure and every policy claim in the final bank-summary.md, one per line, each with exactly where it comes from (the row or band in figures.csv, the row in customers.csv, or the policy section and the sentence it relies on), and an empty column "Confirmed by me". Don't change the summary. Never commit or push.
+  Make step-06-second-opinion/work/fact-check.md: every figure and every policy claim in the final bank-summary.md, one per line, each with exactly where it comes from (the row or band in figures.csv, the row in customers.csv, or the policy section and the sentence it relies on), and an empty column "Confirmed by me". Don't change the summary. Never commit or push.
   ```
 - [ ] **Confirm the figures that matter most.** Add up the total owed and the overdue total yourself in your spreadsheet (select the column; the sum shows at the bottom of the window), and confirm every figure that either reviewer questioned. Write "yes", or what you found, in the Confirmed by me column.
 - [ ] **Confirm every policy claim.** Open the policy at each section the list names and check that the sentence is there and says that.
 - [ ] **The largest exposure is right.** Find the customer with the largest balance in `figures.csv` yourself, and compare it with its limit in `customers.csv`.
 - [ ] **Nothing untraced.** Every figure and claim in the summary is on the list with a source, and every source the list names exists. Remove or fix anything that couldn't be traced.
 - [ ] **Mark it.** At the end of `work/fact-check.md`, write "Checked by <your name>, <date>". Only now could Rosa sign.
-- [ ] **Make the bank's copy, and check it too.** As in step 02, a bank gets a fixed copy, not your working file. In your main chat, paste:
+- [ ] **Make the bank's copy, and check it too.** As in step 04, a bank gets a fixed copy, not your working file. In your main chat, paste:
 
   ```text
-  Make a doc called "Bank summary" from step-04-second-opinion/work/bank-summary.md, word for word, with no changes. Then save a PDF copy in step-04-second-opinion/work/bank-summary.pdf. Never commit or push.
+  Make a doc called "Bank summary" from step-06-second-opinion/work/bank-summary.md, word for word, with no changes. Then save a PDF copy in step-06-second-opinion/work/bank-summary.pdf. Never commit or push.
   ```
 
   If saving into the folder fails, or you are on the free route, export the PDF from the doc yourself (the arrow beside its name, then **Export**) and move it into `work/`. Open the PDF and compare every figure with `work/fact-check.md`. If you change the summary later, check it again and save a new PDF.
@@ -278,8 +280,8 @@ This is the human check. It comes last, and nobody else can do it.
 Do this last, after the checks and your notes. Every step ends this way: you, not the AI, decide what is kept.
 
 1. In GitHub Desktop, open **Changes** and read each changed file. Only files in this step's folder should have changed.
-2. Type the summary `step-04: bank summary with a second opinion` and click **Commit to main**.
-3. In **History**, right-click that commit, choose **Create Tag…**, type `step-04-done` and click **Create Tag**.
+2. Type the summary `step-06: bank summary with a second opinion` and click **Commit to main**.
+3. In **History**, right-click that commit, choose **Create Tag…**, type `step-06-done` and click **Create Tag**.
 4. Click **Push origin**. Your work and its tag are now in your fork on GitHub.
 
 ## Submission checklist
@@ -294,7 +296,7 @@ Do this last, after the checks and your notes. Every step ends this way: you, no
 - [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
 - [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-1-nishas-ai-team/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
 - [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
-- [ ] Committed, tagged `step-04-done` and pushed
+- [ ] Committed, tagged `step-06-done` and pushed
 
 ## References
 
@@ -304,4 +306,4 @@ Do this last, after the checks and your notes. Every step ends this way: you, no
 
 ---
 
-[← Step 03: Behind the Screen: A Safe Desk for the Work](../step-03-behind-the-screen/) · [Roadmap](../README.md#roadmap) · [Step 05: An Overnight Job for a Client →](../step-05-overnight-client-job/)
+[← Step 05: Behind the Screen: A Safe Desk for the Work](../step-05-behind-the-screen/) · [Roadmap](../README.md#roadmap) · [Step 07: An Overnight Job for a Client →](../step-07-overnight-client-job/)
