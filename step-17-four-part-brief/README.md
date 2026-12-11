@@ -10,6 +10,10 @@ Brief the Receivables Worker the way Part II teaches: by its outcome, context, f
 
 > 🧭 **Your prompts in this step: Modify.** The prompts are given, but they are a starting point. Before you paste each one, read it and change what doesn't fit what you found in earlier steps (a file name, a check, a limit). In `NOTES.md`, record one prompt you changed, and why.
 
+> 🎯 **The AI skill in this step:** writing a Four-Part Brief (outcome, context, format and constraints), breaking a job into stages with a check between them, and fixing a weak result by changing only the part of the brief that failed. Copperleaf is only the material you practise on.
+>
+> **Copperleaf facts for this step:** the date is Monday 2 November 2026. The policy is `copperleaf/policies/credit-and-collections-policy.md`. Your checked figures are in `step-02-three-deliverables/work/claude/figures.csv`. If your step 02 figures didn't pass their checks, use the checked copy in [`step-03-behind-the-screen/start/figures.csv`](../step-03-behind-the-screen/start/figures.csv) instead, and say so in `NOTES.md`.
+
 ## Learn first
 
 Read these in [The AI Agent Factory](https://agentfactory.panaversity.org/) before you start:
@@ -94,7 +98,7 @@ Include a step only if it is a control the policy requires, and say which sectio
 Using chapter 5.3, add a "Stages" section to brief.md: stage 1, match the payments and list the ones that need a person; STOP for me to check them; stage 2, age the open invoices; stage 3, draft the reminders due. Say what is handed from one stage to the next, and where the stop is.
 ```
 
-**5. Run it.** In your project's main chat, ask for a fresh thread ([how](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)) and paste:
+**5. Run it.** In your project's main chat, ask the coordinator for a fresh thread ([how](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)) and paste:
 
 ```text
 Run step-17-four-part-brief/work/brief.md, stage 1 only, as of Monday 2 November 2026. Save the results in step-17-four-part-brief/work/runs/claude/. Then stop.
@@ -137,6 +141,26 @@ In step-17-four-part-brief/work/role-contract.md, add the weekly run's brief (wo
 - [ ] **The results are right.** Stage 1 matches your checked step 1 matches; stage 2's total matches your step 2 total.
 - [ ] **Each iteration changed one part,** and `iterations.md` says which.
 - [ ] **The fresh chat matched.** Or, where it didn't, you found which part of the brief left it room to differ.
+
+### Good, weak and failed: compare your own work
+
+These examples are made up. Compare your own `brief.md` with them before you tick the boxes above.
+
+**The "Done when" line:**
+
+| | What it says | Why |
+| --- | --- | --- |
+| ✅ Good | "Done when: every payment in the file has one row, each row is either matched or 'needs a person' with a reason quoting the rows it used, and the summary's total equals the total of the payments file." | Someone else could test every part of it, without asking you what you meant |
+| ⚠️ Weak | "Done when the matching is complete and accurate." | "Complete" and "accurate" aren't defined, so the worker decides what they mean |
+| ❌ Failed | "Done when Claude says it has finished." | That is the claim, not a test. The brief hands the check to the worker |
+
+**The governed source:**
+
+| | What it says | Why |
+| --- | --- | --- |
+| ✅ Good | "Credit limits and terms: `customers.csv` only (policy 3.2). Do not use any other file that holds limits or terms, even if it looks newer." | Names the one file that wins, the rule behind it, and what to do with the rest |
+| ⚠️ Weak | "Use the latest data." | "Latest" is the worker's guess, and a file's date doesn't make it official |
+| ❌ Failed | "Use whatever files are in the folder." | Every file in the folder now counts as true, including old ones |
 
 ## Practice questions
 

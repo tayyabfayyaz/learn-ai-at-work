@@ -12,6 +12,10 @@ See Copperleaf's receivables work the way Part I of the book sees it. You place 
 
 > 🆓 **On the free route:** you have no cloud project, so skip what instruction 5 marks *cloud run only* (the push and the branch review). Hand the task off by giving the complete instruction to a fresh ordinary chat with no other context, save its result yourself, and mark it **simulated: not run unattended**.
 
+> 🎯 **The AI skill in this step:** telling a single answer from a delegated job and from a role held every week, and writing a short brief for each. Copperleaf is only the material you practise on.
+>
+> **Copperleaf facts for this step:** the date is Monday 2 November 2026. The policy is `copperleaf/policies/credit-and-collections-policy.md`. Your checked figures are in `step-02-three-deliverables/work/claude/figures.csv`. If your step 02 figures didn't pass their checks, use the checked copy in [`step-03-behind-the-screen/start/figures.csv`](../step-03-behind-the-screen/start/figures.csv) instead, and say so in `NOTES.md`.
+
 ## Learn first
 
 Read these in [The AI Agent Factory](https://agentfactory.panaversity.org/) before you start:
@@ -116,7 +120,7 @@ Then check each result yourself: re-add one total, and open the source for one r
 Make step-13-chatbots-to-ai-workers/work/where-it-lives.md: for each of the five briefs, where the work ran (this computer, or somewhere else) and where its result is kept now (a file in my folder, only in this chat, or a download). Say what would be lost if I deleted this thread.
 ```
 
-Tomorrow, in the main chat, ask for a fresh thread ([how](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)) and give it only `What did we find in the five briefs yesterday?` Then check what survived: the files, or the chat? Add what you found to `where-it-lives.md`.
+Tomorrow, in the main chat, ask the coordinator for a fresh thread ([how](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)) and give it only `What did we find in the five briefs yesterday?` Then check what survived: the files, or the chat? Add what you found to `where-it-lives.md`.
 
 **5. Hand off one task.** Choose brief 3 ("what falls due this week") and hand it off so it runs without you watching, as a scheduled task in your cloud project, `learn-ai-at-work-cloud`, which you set up in [step 5](../step-05-overnight-client-job/README.md):
 
@@ -161,7 +165,7 @@ For the briefs with one right answer: the credit limits in `customers.csv` add u
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Eleven short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all eleven against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A team wants Claude to reconcile a bank statement every week, keep a record of what it found, and pick up next week where it left off. What is this asking for? *Choose one.*
 
@@ -233,10 +237,17 @@ For the briefs with one right answer: the credit limits in `customers.csv` add u
 - **C.** It runs on a cheaper model than an AI Worker is allowed to use
 - **D.** It answers questions, while an AI Worker only runs reviewed, approved jobs
 
+**11.** A weekly cloud task finished its report on a borrowed machine, but nobody saved it anywhere lasting, and the machine was cleared. The worker still runs next week as usual. Which idea failed? *Choose one.*
+
+- **A.** Continuity: the worker lost who it is when the machine was cleared
+- **B.** Persistence: the result was never kept somewhere it could be got back
+- **C.** Execution: the task should have run on one machine that stays on
+- **D.** All three, because clearing a machine resets the worker and its results
+
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all ten</summary>
+<summary>Open the answers only after you have answered all eleven</summary>
 
 **1. A.** Recurring work that carries on needs continuity, somewhere to run and somewhere to keep results. A single query (B) keeps nothing, a bigger context window (C) still ends with the chat, and a saved prompt (D) carries instructions but not last week's findings. *Domain 4: Workflow Design and Integration. Read:* [1.4 Continuity, execution and persistence](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/continuity-execution-persistence/)
 
@@ -257,6 +268,8 @@ For the briefs with one right answer: the credit limits in `customers.csv` add u
 **9. C.** Where it runs, what it may reach and where results persist decide a hand-off. Speed (A) and a strong model (B) don't make it safe, and frequent check-ins (D) undo the hand-off. *Domain 4: Workflow Design and Integration. Read:* [1.3 Where the work runs](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/where-the-work-runs/)
 
 **10. A.** A worker holds a role with limits and an owner. Tools (B), the model (C) and schedules or approved jobs (D) don't define a worker. *Domain 4: Workflow Design and Integration. Read:* [1.1 The ladder of interaction](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/ladder-of-interaction/)
+
+**11. B.** Persistence is where results are kept so you can get them back, and that is what failed. The worker is still the same worker next week, so continuity held (A), a temporary machine is normal (C), and the three ideas change independently (D). *Domain 4: Workflow Design and Integration. Read:* [1.4 Continuity, execution and persistence](https://agentfactory.panaversity.org/ai-worker-paradigm/from-chatbots-to-ai-workers/continuity-execution-persistence/)
 
 </details>
 

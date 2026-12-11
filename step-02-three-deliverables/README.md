@@ -6,7 +6,16 @@ Turn one piece of receivables work into the three things a business actually use
 
 > 🍃 **Copperleaf's ask:** Amira, Copperleaf's owner, asks every month how much customers owe and who is late. She wants one sheet she can sort, one page she can read, and slides she can show the bank.
 
-> ⏱️ **About 6 to 8 hours**, including the reading. Good places to pause: after instruction 4, after instruction 6a, and after the checks. Your artifacts stay in Claude's **Artifacts** tab between sittings. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
+> ⏱️ **About 5 to 6 hours**, including the reading. Good places to pause: after instruction 4, after instruction 6a, and after the checks. Your artifacts stay in Claude's **Artifacts** tab between sittings. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
+
+> 🎯 **The AI skill in this step:** turning one set of checked figures into the three things a business uses (a sheet, a doc and slides) as live Claude artifacts, improving them together with Claude, and keeping all three in agreement. Copperleaf is only the material. The facts below are all the receivables knowledge this step needs.
+>
+> **Facts for this step**
+>
+> - The date is **Monday 2 November 2026**. **Days overdue** = 2 November minus the due date. The age bands are not yet due, 1 to 30, 31 to 60, 61 to 90 and over 90 days ([Receivables in five minutes](../copperleaf/README.md#receivables-in-five-minutes)).
+> - Rosa has already decided what happens to the eight payments that needed a person in step 01. Her decisions are in [`start/rosas-decisions.md`](start/rosas-decisions.md): you don't work them out.
+> - A disputed invoice goes on its own line, never in the bands.
+> - The memo cites two parts of the policy: section 4 (holds) and section 5 (the reminder schedule).
 
 ## Learn first
 
@@ -47,7 +56,7 @@ Three artifacts in Claude, which stay in its **Artifacts** tab, and a copy of ea
 - The slides **Monday meeting**, saved as `work/claude/monday-slides.pptx`: five slides for Amira's Monday meeting
 - `work/claude/figures.csv`: the checked figures every later step uses
 - Optional: `work/chatgpt/`, the same files made in ChatGPT
-- `work/my-checks.md`: Rosa's decisions on the eight payments that need a person, the three totals you worked out by hand, and whether all three deliverables agree
+- `work/my-checks.md`: the total and the age you worked out by hand, the result of every check, and whether all three deliverables agree
 - Optional, on a paid plan: `work/dashboard-note.md`, on the same view built as a dashboard through a connector
 - `NOTES.md`: the name of each artifact and where its copy is saved, one line for each of the four ways you improved the memo, one line for each of the three ways you changed the slides, and (if you used ChatGPT) how the two apps compared
 
@@ -71,17 +80,12 @@ Three artifacts in Claude, which stay in its **Artifacts** tab, and a copy of ea
 
 > 🆓 **On the free route:** docs and slides work on every plan, but sheets need a paid plan. Make the book's free-plan version instead: in instruction 5, ask for a doc called "Aged receivables sheet" that holds only the two tables, and in instruction 8 save it as a Word copy, `work/claude/aged-receivables.docx`. Its totals are Claude's own arithmetic, not formulas, so add the band totals up yourself in [Check it](#check-it). Without a project on your folder, download each copy from the chat and move it into `work/claude/` yourself (Step 00, A9).
 
-**3. Settle the figures first.** One set of figures, then three shapes. First, Rosa has read your step 01 summary and decided on the eight payments that need a person. Write her decisions in your own words in `work/my-checks.md`, under the heading "Rosa's decisions":
-
-- **Apply three, as the files show:** PAY-9035's 50.49 to INV-4247 as a part payment (50.50 stays open); 281.05 of PAY-9036 to INV-4242, with the 120.00 extra held as unallocated (policy 8.1); and PAY-9038 to INV-4197 (1,395.69) and INV-4256 (1,442.92), as Westgate's remittance (`emails/04`) shows.
-- **Hold the other five as unallocated:** Riverside's PAY-9037 until Ben confirms with the customer what it pays (you do that in step 07), and PAY-9039, PAY-9040, PAY-9041 and PAY-9042 until the customer is contacted (policy 8.2).
-
-Then paste:
+**3. Settle the figures first.** One set of figures, then three shapes. First, Rosa has read your step 01 summary and decided on the eight payments that need a person: apply three as the files show, and hold the other five (Riverside's until Ben confirms it with the customer, which you do in step 07). Her decisions are written down for you in [`start/rosas-decisions.md`](start/rosas-decisions.md). Read it once; you don't need to copy it anywhere. Then paste:
 
 ```text
 I'm doing Step 02 of the bootcamp. First, settle the figures, and make no deliverables yet.
 
-Start from copperleaf/invoices.csv (the ledger before last week's payments) and apply last week's payments using my checked matches in step-01-first-whole-job/work/claude/payment-matches.csv: apply the rows marked "matched" (with any correction I noted in step-01-first-whole-job/work/my-checks.md), and the three payments Rosa approved under "Rosa's decisions" in step-02-three-deliverables/work/my-checks.md, exactly as she approved them. Leave every other "needs a person" payment unapplied, and give me the total left unallocated.
+Start from copperleaf/invoices.csv (the ledger before last week's payments) and apply last week's payments using my checked matches in step-01-first-whole-job/work/claude/payment-matches.csv: apply the rows marked "matched" (with any correction I noted in step-01-first-whole-job/work/my-checks.md), and the three payments Rosa approved in step-02-three-deliverables/start/rosas-decisions.md, exactly as she approved them. Leave every other "needs a person" payment unapplied, and give me the total left unallocated.
 
 Then, as of Monday 2 November 2026, list every invoice still open, with customer, invoice date, due date, amount still open, days overdue (2 November minus the due date) and age band: not yet due, 1-30, 31-60, 61-90, over 90. Keep disputed invoices out of the bands and show them on their own line.
 
@@ -176,16 +180,15 @@ See for yourself that a copy is only a copy: type one word into the memo artifac
 ## Check it
 
 - [ ] **The grand total, by hand.** In `figures.csv`, add up the open amounts yourself. It must equal the total Claude reported in instruction 3, and the grand total in the sheet.
-- [ ] **Three ages, by hand.** Pick three invoices: one not yet due, one in 1 to 30 days and one of the oldest. Work out each one's days overdue yourself from its due date to 2 November 2026, and check its band.
-- [ ] **The payments really were applied.** Pick two invoices that a matched payment paid last week. Neither should appear as open.
+- [ ] **One age, by hand, and the rule behind the rest.** Pick the oldest invoice and work out its days overdue yourself, from its due date to 2 November 2026 (a date calculator on the web is fine), and check its band. Then ask Claude how it worked out days overdue and the bands, and check that its rule is the one your prompt gave. One checked example plus the right rule covers every row.
+- [ ] **The payments really were applied.** Pick one invoice that a matched payment paid last week, and INV-4197, which Rosa's decision cleared. Neither should appear as open.
 - [ ] **The disputed invoice is on its own line,** and is not counted as overdue in the bands.
 - [ ] **The sheet uses formulas.** In the sheet artifact, click a band total on the Summary tab. It shows a formula, not a typed number. (On the free route, your table in a doc has no formulas: add each band total up yourself instead.)
-- [ ] **The formulas cover every row.** A formula that stops at the old last row is a common mistake. Add a test row at the bottom of the Invoices tab with an open amount of 1,000.00 and a due date after 2 November 2026. The grand total and the not-yet-due total should each rise by exactly 1,000.00. Then delete the test row and check that both totals are back. (Not on the free route: there you add the totals up yourself.)
 - [ ] **All three agree.** The total owed and the overdue total are the same in the sheet, the memo and the slides.
 - [ ] **No rounded figures.** The slides show each figure exactly as the sheet does, such as 36,878.25, not "36.9k": a rounded number can hide a mistake.
 - [ ] **All three are still private.** On each artifact, **Share** shows that only you can open it.
 - [ ] **The copies match.** Each copy in `work/claude/` shows the same total owed as its artifact, and the memo copy has the changes you made in instruction 6a.
-- [ ] **Every policy claim in the memo is right.** Open the policy at each section the memo cites and check it says that.
+- [ ] **The policy claims in the memo are right.** Ask Claude to list every policy section the memo cites, each with the sentence from the policy it relies on. Open the policy at two of them and check that the sentence is there and says that. If either is wrong, check the rest the same way.
 
 <details>
 <summary>Check your answer (open it only after your own checks)</summary>
@@ -208,7 +211,7 @@ The overdue total (1 to 90 days) is **17,765.64**. If your total is **40,048.40*
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Fifteen short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all fifteen against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Seventeen short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all seventeen against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A sales director wants the quarter's pipeline as something she can sort and filter, plus a one-page note for the board. Which pair of deliverables fits each reader? *Choose one.*
 
@@ -315,10 +318,24 @@ The overdue total (1 to 90 days) is **17,765.64**. If your total is **40,048.40*
 - **C.** That Create and edit files is turned on in Settings, under Capabilities
 - **D.** That Research is turned on, so Claude can look up how to build a sheet
 
+**16.** An analyst's doc artifact has one wrong sentence in a long section. She wants only those words changed, and the rest left exactly as it is. Which way fits best? *Choose one.*
+
+- **A.** Ask Claude in the chat to rewrite the section with the sentence corrected
+- **B.** Select the sentence, click Ask Claude, and type the change she wants
+- **C.** Export the doc to Word, fix the sentence there, and upload it again
+- **D.** Ask Claude for a new version of the whole doc with the sentence put right
+
+**17.** A manager wants the board to read a Claude doc before Friday, but not change it. What should she check before sending anyone the link? *Choose one.*
+
+- **A.** That the doc is exported as a PDF first, since any shared link allows editing
+- **B.** Nothing: a doc artifact is shared with the whole company when it is made
+- **C.** That each board member has signed in to Claude once, so the doc appears
+- **D.** What her Share button offers, and that board members get Viewer, not Editor
+
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all fifteen</summary>
+<summary>Open the answers only after you have answered all seventeen</summary>
 
 **1. C.** Pick the form the next reader uses: a sheet for someone who sorts and filters, a document for a board that reads a note. One form for both (A, B) or the forms swapped (D) ignores the readers. *Domain 2: Output Evaluation and Quality Control. Read:* [One job, three deliverables](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/one-job-three-deliverables/)
 
@@ -350,6 +367,10 @@ The overdue total (1 to 90 days) is **17,765.64**. If your total is **40,048.40*
 
 **15. C.** Making files and artifacts needs Create and edit files turned on under Settings, Capabilities (on Team and Enterprise plans, an owner turns it on). Memory (A), incognito (B) and Research (D) don't decide whether Claude can create a file. *Domain 3: Capability, Model, and Context Selection. Read:* [Build Something](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/overview/)
 
+**16. B.** Selecting words and using Ask Claude changes only those words. Asking in the chat (A) or for a new version (D) invites changes elsewhere, and a Word round trip (C) leaves a copy that no longer matches the artifact. Typing the fix herself would also work for one sentence. *Domain 4: Workflow Design and Integration. Read:* [Docs](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/docs/)
+
+**17. D.** An artifact starts private, and the owner chooses who sees it and at what level: a Viewer can read, an Editor can also change it. So check what Share offers on her plan and give Viewer. Links don't always allow editing (A), docs aren't shared automatically (B), and an account alone (C) doesn't set the access level. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [Docs](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/docs/#share-it-and-save-a-copy)
+
 </details>
 
 
@@ -366,8 +387,8 @@ Do this last, after the checks and your notes. Every step ends this way: you, no
 
 - [ ] `work/claude/` with `figures.csv` and a copy of each artifact: `aged-receivables.xlsx` (`aged-receivables.docx` on the free route), `overdue-memo.docx` and `monday-slides.pptx`
 - [ ] Optional: `work/chatgpt/` with ChatGPT's files
-- [ ] `work/my-checks.md` with your three hand-worked totals and the result of every check
-- [ ] **Checked:** the grand total and three ages worked out by you, and the same figures in all three deliverables
+- [ ] `work/my-checks.md` with your hand-worked total and age and the result of every check
+- [ ] **Checked:** the grand total and one age worked out by you, Claude's rule for the rest checked, and the same figures in all three deliverables
 - [ ] `NOTES.md`: the name of each artifact, one line for each of the four ways you improved the memo, and one line for each of the three ways you changed the slides
 - [ ] `NOTES.md`: how the apps compared (if you did the optional ChatGPT part), and where each kept its work
 - [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
@@ -375,6 +396,8 @@ Do this last, after the checks and your notes. Every step ends this way: you, no
 - [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
 - [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed, tagged `step-02-done` and pushed
+
+> 🎉 **Your first win.** When steps 1 and 2 have passed, about 10 to 15 hours in, Step 00 included, you have done something most people who use AI never do: you handed an AI a whole job, checked what came back against its sources instead of trusting it, and turned one set of checked figures into a sheet, a memo and slides for real readers. That skill is useful at work tomorrow, in any job. It is not a level or a certificate, just a good moment to notice how far you have come, and to tell someone. The first finish line, AI Work Practitioner, is at step 12 ([Three finish lines](../README.md#milestones-and-pacing)).
 
 ## References
 

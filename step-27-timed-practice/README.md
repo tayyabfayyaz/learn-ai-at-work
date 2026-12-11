@@ -12,6 +12,8 @@ The last exam-preparation step, and the last step of the bootcamp. You plan exam
 
 > 🆓 **On the free route:** everything in this step works on a free plan, and the book's sample exams are free.
 
+> 🎯 **The AI skill in this step:** keeping your judgment under time pressure, and deciding from evidence when you are ready to book the exam.
+
 ## Learn first
 
 Read these in [The AI Agent Factory](https://agentfactory.panaversity.org/) before you start:
@@ -237,6 +239,8 @@ Do this last, after your last sitting and your notes. Every step ends this way: 
 - [ ] `NOTES.md`: how many hours the step took you, and how many sittings (it helps us correct the time estimates)
 - [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed, tagged `step-27-done` and pushed
+
+> 🏁 **Finish line 3: AI Worker Manager.** When steps 21 to 27 have passed, with the step 23 and 24 defences and the changed-data check, you have finished the bootcamp. You can run work that happens without you, govern it, find out why it failed, prove a complete delegated job from brief to checked result, and you know where you stand for the exam. [What comes next](../README.md#what-comes-next) shows where to go from here.
 
 ## References
 

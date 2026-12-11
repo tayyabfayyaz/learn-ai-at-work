@@ -10,6 +10,15 @@ Follow Nisha's first paid job in the book's second case, and hand over a bigger 
 
 > 🆓 **On the free route:** you have no cloud project, so skip everything marked *cloud run only*: instructions 3, 6 and 9, the push in instruction 5, and the last item of Check it. Write the brief in an ordinary chat with the files attached, and save it as `work/brief.md` yourself ([Step 00, A9](../step-00-readiness-check/README.md#part-a-set-up)). Do instruction 4's test in an ordinary chat. In the evening, start the job in a new ordinary chat with the brief and the files it names attached: paste instruction 5's prompt without its first line and without its last two sentences, which are about the branch. Save what it makes into `work/statement-pack/`, mark the pack **simulated: not run unattended**, and do the morning check on the files in your folder. Do instruction 8 in a new ordinary chat.
 
+> 🎯 **The AI skill in this step:** handing a bigger job to an AI that runs overnight in the cloud, on its own branch, and checking its work in the morning before anything is kept. Copperleaf is only the material. The facts below are all the receivables knowledge this step needs.
+>
+> **Facts for this step**
+>
+> - The date is **Monday 2 November 2026**. What is open and how overdue is in your checked `step-02-three-deliverables/work/claude/figures.csv`; customer names are in `copperleaf/customers.csv`.
+> - The reminder schedule (policy 5.1), counted in days after the due date: **7** friendly reminder, **21** second reminder with a statement, **35** phone call, **45** final notice signed by the Finance Manager, **60** account on hold. A disputed invoice gets no reminder (6.2), and no tool ever sends one (5.3).
+> - A hold at 60 days is proposed by the Credit Controller and approved by the Finance Manager (4.3). Letters leave out contact names (10.2).
+> - **If your step 02 figures didn't pass their checks,** don't stop to redo step 02. Use the checked copy in [`step-03-behind-the-screen/start/figures.csv`](../step-03-behind-the-screen/start/figures.csv) instead: wherever a prompt names `step-02-three-deliverables/work/claude/figures.csv`, write `step-03-behind-the-screen/start/figures.csv`, and say so in `NOTES.md`. The checked copy is already on your fork, so a cloud run can read it too.
+
 ## Learn first
 
 Read these in [The AI Agent Factory](https://agentfactory.panaversity.org/) before you start:
@@ -182,7 +191,7 @@ If a commit changed anything else (a `README.md`, a file in `copperleaf`, anothe
 
 **7. The morning check.** Stay on the run's branch, and open your `learn-ai-at-work` project, which now sees the branch's files in your folder. (On the free route, the pack is already in your folder.) Open `work/statement-pack/index.md` first, then do every check in [Check it](#check-it). Record each finding, and what you corrected, in `work/morning-check.md`. Ask Claude to fix a letter only by naming the letter and the exact problem.
 
-**8. Instructions or memory?** In your `learn-ai-at-work` project's main chat, ask for a fresh thread ([how](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)) and paste:
+**8. Instructions or memory?** In your `learn-ai-at-work` project's main chat, ask the coordinator for a fresh thread ([how](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)) and paste:
 
 ```text
 Without reading any file: what is Copperleaf's reminder schedule? Then tell me where your answer came from.

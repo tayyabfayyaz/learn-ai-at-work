@@ -12,6 +12,8 @@ The first of three exam-preparation steps, built on the book's [Appendix C](http
 
 > 🆓 **On the free route:** everything in this step works on a free plan, and the book's sample exams are free. If instruction 4 finds a guide task you could only simulate, such as connecting a data source, say so: on the exam you still need to know how it works in Claude.
 
+> 🎯 **The AI skill in this step:** reading a short scenario about someone else's AI work and choosing the best next step, quickly and without AI.
+
 ## Learn first
 
 Read these in [The AI Agent Factory](https://agentfactory.panaversity.org/) before you start:

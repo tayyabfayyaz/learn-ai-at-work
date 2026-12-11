@@ -8,6 +8,8 @@ Step back and see where the work you did in steps 1 to 7 fits in the bigger chan
 
 > ⏱️ **About 3 to 4 hours**, including the reading. Good places to pause: after instruction 2, after instruction 5, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
 
+> 🎯 **The AI skill in this step:** seeing where AI work is heading, on the ladder of interaction and the five horizons, and placing a real piece of work on it. Copperleaf is only the material you practise on.
+
 ## Learn first
 
 Read these in [The AI Agent Factory](https://agentfactory.panaversity.org/) before you start:

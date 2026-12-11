@@ -10,6 +10,15 @@ Learn what happens while the AI works, then set up a safe desk for Copperleaf's 
 
 > 🆓 **On the free route:** run the reminder-list instruction by hand in an ordinary chat at the time you would have scheduled it, save it as `work/reminder-list-run-1.md` with **simulated** in its first line, and write in `NOTES.md` what a real scheduled run would and wouldn't remember. The desk-sheet and lock-test parts work as written.
 
+> 🎯 **The AI skill in this step:** deciding where AI work runs, what it may reach and who signs, testing those limits, and scheduling a job that runs while you are away. Copperleaf is only the material. The facts below are all the receivables knowledge this step needs.
+>
+> **Facts for this step**
+>
+> - The date is **Monday 2 November 2026**. What is still open, and how overdue, is in your checked `step-02-three-deliverables/work/claude/figures.csv`.
+> - The reminder schedule (policy 5.1), counted in days after the due date: **7** friendly reminder, **21** second reminder with a statement, **35** phone call, **45** final notice signed by the Finance Manager, **60** account on hold. A disputed invoice gets no reminder (6.2), and no tool ever sends one (5.3).
+> - Rosa, the Finance Manager, signs anything that goes to a customer.
+> - **If your step 02 figures didn't pass their checks,** don't stop to redo step 02. Use the checked copy in [`step-03-behind-the-screen/start/figures.csv`](start/figures.csv) instead: wherever a prompt names `step-02-three-deliverables/work/claude/figures.csv`, write `step-03-behind-the-screen/start/figures.csv`, and say so in `NOTES.md`.
+
 ## Learn first
 
 Read these in [The AI Agent Factory](https://agentfactory.panaversity.org/) before you start:
@@ -89,7 +98,7 @@ To check it worked, paste instruction 2's prompt again in your project's main ch
 
 You should see both the Step 00 instructions and the new line in **Project instructions** when you open **Memory** again.
 
-Then tell the coordinator how you want it to work. In your project's main chat, paste:
+Then make sure the coordinator knows how you want it to work. If you didn't already in [Step 00, check 7](../step-00-readiness-check/README.md#7-working-with-your-projects-coordinator), paste in your project's main chat:
 
 ```text
 Before you start any thread, tell me what it will do and wait for my go-ahead.
@@ -174,7 +183,7 @@ The highest stage each overdue invoice has reached on 2 November 2026 (policy 5.
 - **35 days, phone call:** INV-4193, Harbourline (38 days); INV-4196, Pocket Espresso (37 days).
 - **21 days, second reminder with a statement:** INV-4207, Harbourline (29 days); INV-4206, Pocket Espresso (29 days).
 - **7 days, friendly reminder:** INV-4217 Seven Bridges (19), INV-4220 Riverside (17; its payment is still unconfirmed), INV-4221 Maple Court (16), INV-4224 Westgate (15), INV-4231 Westgate (9), INV-4234 Fig & Honey (8).
-- **Never on the list:** INV-4199 (disputed, 6.2), and any invoice a payment cleared last week, including Westgate's INV-4197 and INV-4256, which PAY-9038 cleared once Rosa approved it in step 02. If INV-4197 is on your list at 36 days, your figures left out Rosa's decisions: go back to step 02.
+- **Never on the list:** INV-4199 (disputed, 6.2), and any invoice a payment cleared last week, including Westgate's INV-4197 and INV-4256, which PAY-9038 cleared once Rosa approved it in step 02. If INV-4197 is on your list at 36 days, your figures left out Rosa's decisions: use the checked copy in `start/figures.csv` (see Facts for this step) and run the list again.
 
 </details>
 

@@ -8,6 +8,10 @@ Practise the judgment that stays yours when AI writes the first draft. Harbourli
 
 > ⏱️ **About 5 to 7 hours**, including the reading. Good places to pause: after instruction 6, after instruction 9, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later. Sit the sample exam (instruction 10) in one sitting, against the clock.
 
+> 🎯 **The AI skill in this step:** keeping your own judgment when AI drafts a decision: its evidence, its assumptions, the traps, what would change the answer, and who decides. Copperleaf is only the material you practise on.
+>
+> **Copperleaf facts for this step:** the date is Monday 2 November 2026. The policy is `copperleaf/policies/credit-and-collections-policy.md`. Your checked figures are in `step-02-three-deliverables/work/claude/figures.csv`. If your step 02 figures didn't pass their checks, use the checked copy in [`step-03-behind-the-screen/start/figures.csv`](../step-03-behind-the-screen/start/figures.csv) instead, and say so in `NOTES.md`.
+
 ## Learn first
 
 Read these in [The AI Agent Factory](https://agentfactory.panaversity.org/) before you start:
@@ -89,7 +93,7 @@ Which account other than Harbourline might a careless reading say is also more t
 
 (Look at the payments file yourself too.)
 
-**7. Ask AI to argue against it.** In the main chat, ask for a fresh thread ([how](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)), paste this, and then paste your draft below it in the same message:
+**7. Ask AI to argue against it.** In the main chat, ask the coordinator for a fresh thread ([how](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)), paste this, and then paste your draft below it in the same message:
 
 ```text
 Here is a recommendation and its evidence. Make the strongest honest case against it, point by point. Don't soften it.
@@ -309,6 +313,8 @@ Do this last, after the checks. Every step ends this way: you, not the AI, decid
 - [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
 - [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed, tagged `step-12-done` and pushed
+
+> 🏁 **Finish line 1: AI Work Practitioner.** When steps 1 to 12 have passed, you have reached the first finish line. You can hand an AI a whole job, check what comes back against its sources, and explain why AI can sound right and still be wrong, and your fork holds the finished work to prove it. This is a good place to stop, or to pause. If you pause: push everything, write in this step's `NOTES.md` one line on what you would do next, and when you come back, sync your fork and start [Step 13](../step-13-chatbots-to-ai-workers/). The next finish line, AI Worker Designer, is eight steps away ([Three finish lines](../README.md#milestones-and-pacing)).
 
 ## References
 

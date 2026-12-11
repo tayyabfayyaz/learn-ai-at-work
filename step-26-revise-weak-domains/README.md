@@ -12,6 +12,8 @@ The second exam-preparation step. Step 25 measured where you stand; this step ra
 
 > 🆓 **On the free route:** everything except parts of instruction 7 works on a free plan. Where your plan lacks a feature (a project, memory or a skill), mark that part *simulated* and explain how it works in Claude.
 
+> 🎯 **The AI skill in this step:** raising your weakest exam domains on purpose, skill by skill, and checking AI-written practice questions against the book.
+
 ## Learn first
 
 Read these in [The AI Agent Factory](https://agentfactory.panaversity.org/) before you start:

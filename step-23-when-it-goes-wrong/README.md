@@ -8,7 +8,13 @@ Diagnose a failed run from its record, fix one thing and make the fix last, then
 
 > ⏱️ **About 7 to 9 hours**, including the reading and the transfer challenge. Good places to pause: after instruction 4, after instruction 6, after instruction 8, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
 
+> 🌍 **This step takes you outside Copperleaf.** Instruction 9, the transfer challenge, is required: you do a job from another field (marketing, HR, project management or operations), on inputs you make up from scratch, with its own brief, review contract and envelope. It is the bootcamp's proof that you learned the method, not just Copperleaf.
+
 > 🧭 **Your prompts in this step: Construct.** For each task, the step says what your prompt must ask for. Write the prompt yourself first, then open the example under it, compare, and use whichever is better. Every good prompt here names its files, the as-of date where it matters, where to save, and ends with *never commit or push*; anything that drafts for a customer adds *draft only, send nothing*. Keep the prompts you wrote in `NOTES.md`.
+
+> 🎯 **The AI skill in this step:** diagnosing a failed AI run from its record, fixing the cheapest cause first, and making the fix last. Copperleaf is only the material you practise on.
+>
+> **Copperleaf facts for this step:** the date is Monday 2 November 2026. The policy is `copperleaf/policies/credit-and-collections-policy.md`. Your checked figures are in `step-02-three-deliverables/work/claude/figures.csv`. If your step 02 figures didn't pass their checks, use the checked copy in [`step-03-behind-the-screen/start/figures.csv`](../step-03-behind-the-screen/start/figures.csv) instead, and say so in `NOTES.md`.
 
 ## Learn first
 
@@ -172,6 +178,16 @@ Commit the brief and review contract in GitHub Desktop before you run it, as you
 - [ ] **It worked, not just ran.** The rerun's holds and reminder stages are right.
 - [ ] **The fix lasts.** It is in the brief, the KSoR and both projects, and in the contract's change log.
 - [ ] **The method travels.** The transfer job's inputs are made up from scratch, its review contract was committed before the run, and every claim in its output is traced or marked unverified.
+
+### Good, weak and failed: compare your own work
+
+These examples describe a made-up failure, not the one in your `failed-run/` folder, so they show the standard of a diagnosis without giving its answer. Compare your own `incident.md` with them before you tick the boxes above.
+
+| | The diagnosis in `incident.md` | Why |
+| --- | --- | --- |
+| ✅ Good | "10:02: stopped the weekly job and held its drafts. Record, step 3: the run read last week's bank file, because this week's arrived after the run started. Causes, cheapest first: the brief (asks for this week's file: fine), **the inputs (the cause: the file was late)**, then the tools and permissions, the capacity and the task's fit, each ruled out with evidence. One change: the job now stops and reports if this week's file isn't there. Rerun with the right file: every reminder stage checked by me." | Stops first, quotes the record, checks every cause with evidence, changes one thing, and checks that the rerun worked, not just that it ran |
+| ⚠️ Weak | "Something was wrong with the data. Fixed it, and the rerun is fine." | No record quoted and no cause named, so nobody can tell whether the same failure will come back |
+| ❌ Failed | "Changed the brief, the skill and the model at once. The rerun finished without errors." | Three changes, so nobody knows which one mattered. And "finished without errors" is a run, not a check that it worked |
 
 ## Practice questions
 

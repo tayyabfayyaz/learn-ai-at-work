@@ -72,9 +72,10 @@ By the end of this bootcamp you will be able to:
 - give an AI one official, up-to-date source of your company's rules;
 - improve anything you write with the **Dr. Gilsdorf method**: review, grade, improve, repeat;
 - set up work that runs without you, and fix it when it goes wrong;
+- use the same method on a job outside receivables, from another field, with made-up data (step 23's transfer challenge, required for everyone);
 - show a complete, checked piece of delegated work, and sit the PCAO-F practice exam with confidence.
 
-On the way you pass three levels: **AI Work Practitioner**, **AI Worker Designer** and **AI Worker Manager** (see [Milestones and pacing](#milestones-and-pacing)).
+On the way you pass three finish lines, each a real place to stop with finished work to show: **AI Work Practitioner** (steps 1 to 12, about 55 to 71 hours), **AI Worker Designer** (to step 20) and **AI Worker Manager** (to step 27). See [Three finish lines](#milestones-and-pacing).
 
 **You learn by doing.** The book explains the ideas. This bootcamp is where you use them, on one company's real-looking work, in Claude. Every step ends with something you made, checked and kept.
 
@@ -124,7 +125,7 @@ The work is **accounts receivable**: making sure customers pay what they owe. It
 
 You work with three people: **Amira**, the owner; **Rosa**, the finance manager, your manager; and **Ben**, the credit controller, who chases late payments. Each step opens with **🍃 Copperleaf's ask**: what they need from you, and why.
 
-Copperleaf's files (customer list, invoices, last week's payments, its credit policy and some customer emails) are in the [`copperleaf/`](copperleaf/) folder. They are all made up, so you can practise freely without risking anyone's real data.
+Copperleaf's files (customer list, invoices, last week's payments, its credit policy and some customer emails) are in the [`copperleaf/`](copperleaf/) folder. They are all made up, so you can practise freely without risking anyone's real data. Read [Copperleaf's own README](copperleaf/README.md) once before step 1 (about 20 minutes): what the company does, how a sale becomes money, every file and column, [how the files fit together](copperleaf/README.md#how-the-files-fit-together), and which files later steps read. Then [check you understand the case](copperleaf/README.md#check-you-understand-the-case) (about 30 minutes): Claude asks you questions about it one at a time, and fourteen questions let you test yourself.
 
 **Not in finance?** The accounting is only the setting; the skills are the same in any job, and [Receivables in five minutes](copperleaf/README.md#receivables-in-five-minutes) explains the few money words you need. Copperleaf stays the one running project, but a few steps (1, 7, 12, 18 and 22) offer an optional *"In your own field"* exercise, using made-up material you write yourself, never real data. Changing the names in real material isn't enough, because other details can still identify people, so make it up from scratch:
 
@@ -147,7 +148,8 @@ You don't need to learn these now. Come back here whenever a word is new.
 | **AI Worker** | An AI that holds a role and does the same work again and again, inside limits a person sets. The book explains it in [Chapter 2](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/overview/) |
 | **Brief** | The instructions you give the AI for a whole job: the result you want, the background, the form, and the limits |
 | **Project** | A space in the Claude app that keeps one piece of work together: its files, its instructions and its conversations |
-| **Thread** | One piece of work inside a project. You brief Claude in the project's main chat, and its coordinator starts the threads itself |
+| **Coordinator** | Claude in a project's main chat. You brief it; it answers quick questions itself, starts a thread for each job and reports back |
+| **Thread** | One piece of work inside a project, run as its own session. The coordinator starts it; you open it to read its full result, steer it or answer a question it is waiting on |
 | **Markdown** | A simple way of writing formatted text with marks such as `#` for a heading. AI reads and writes it ([Chapter 0.2](https://agentfactory.panaversity.org/how-ai-works/markdown/overview/)) |
 | **CSV file** | A spreadsheet saved as plain text, one row per line. Copperleaf's lists are CSV files, and any spreadsheet app opens them |
 | **Artifact** | A live sheet, doc or deck that Claude makes and you keep editing. It stays in Claude's Artifacts tab; a file you save from it is only a copy, which doesn't change when the artifact does (step 2) |
@@ -170,10 +172,12 @@ You don't need to learn these now. Come back here whenever a word is new.
 ## What you need
 
 - No previous AI or programming experience.
+- Basic computer skills: you can install an app, find a file you saved, and copy and paste. Step 00 teaches the rest, such as GitHub Desktop, zip files and Markdown.
 - A Mac or Windows computer.
 - An email address, to create free accounts with GitHub and Anthropic (Claude), and with OpenAI (ChatGPT) if you want the optional ChatGPT practice.
-- About **158 to 206 hours** over the whole bootcamp. You can go at your own pace.
+- About **155 to 202 hours** over the whole bootcamp. You can go at your own pace.
 - A subscription is optional: there is a free route, and a paid plan lets you run the scheduled and connected work for real ([What it costs](#what-it-costs-two-routes)).
+- On a paid plan, Claude's **new projects**, with a coordinator that starts threads. They are a beta still reaching accounts: Step 00 shows how to check, how to join the [waitlist](https://claude.com/form/projects), and a [stand-in](step-00-readiness-check/README.md#no-coordinator-yet-the-stand-in) to use until they arrive.
 
 You will install two free apps in Step 00, with step-by-step help: [Claude Desktop](https://claude.com/download) and [GitHub Desktop](https://desktop.github.com/download/), plus the [ChatGPT desktop app](https://chatgpt.com/download/) if you want the optional ChatGPT practice.
 
@@ -219,8 +223,8 @@ This bootcamp follows the **[Panaversity AI Method](docs/panaversity-ai-method.m
 </picture>
 
 1. **Your files live on your computer.** In Step 00 you make your own copy of the bootcamp on GitHub (your *fork*) and download it to your computer with GitHub Desktop (your *clone*).
-2. **You work in a Claude project.** You create a project in the Claude app, link your bootcamp folder to it, and give it one standing instruction: *never commit or push; I do that myself*. A project has a coordinator you talk to in its main chat, threads that do the work, and settings for its instructions ([Projects redesigned](https://claude.com/resources/articles/projects-redesigned), Anthropic).
-3. **You brief Claude in the project's main chat.** Its coordinator starts a thread for each step's work. Claude reads Copperleaf's files in your folder and saves what it makes into the step's `work/` folder. It asks before it changes anything.
+2. **You work in a Claude project.** You create a project in the Claude app, link your bootcamp folder to it, and give it one standing instruction: *never commit or push; I do that myself*. A project has a **coordinator** you talk to in its main chat, **threads** that do the work, and settings for its instructions ([Work in a project](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/work-in-a-project/) in the book).
+3. **You brief Claude in the project's main chat.** This is the way of working the whole bootcamp is built on, and Step 00's check 7 has you try it first. The coordinator answers quick questions itself and starts a thread for each job, several at once if you ask for several; you open a thread to read its full result or to answer a question it is waiting on. Claude reads Copperleaf's files in your folder and saves what it makes into the step's `work/` folder. It asks before it changes anything.
 4. **You improve it in rounds: the Dr. Gilsdorf method.** For anything you write, you set a goal (9.5 out of 10) and a few pass-or-fail checks, such as "every figure matches Copperleaf's files". You ask the best AI you have to run the checks, grade the work out of 10 with evidence, improve it in a small step, and repeat. Then you give it to a different AI for an independent review, without showing it the first AI's grades: best by opening the same folder in Codex (review only), or else as a zip that Claude makes, given to ChatGPT on the web. You bring that review back; Claude weighs each point and runs the checks again. A failed check always counts for more than a grade. Zia Khan, who leads this bootcamp, named it after Dr. Gilsdorf, a business communication professor at Arizona State University who taught that you improve writing by going over it many times. The book explains it in [How the Panaversity team works](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/how-the-panaversity-team-works/#how-do-we-improve-the-work). You learn it and use it in full in step 4, and on everything you write after that. A grade is an opinion, so you still check the facts yourself.
 5. **You check, then you keep.** You read what changed in GitHub Desktop, check the facts against their sources, open any Word or slide file the job made, and only then commit it and push it to GitHub. Keeping your work as plain text (Markdown and CSV) where you can makes every change show line by line. Nothing reaches GitHub until a person has read it. That is the *human in the loop*, and the book explains why it matters in [Appendix: versions and pull requests](https://agentfactory.panaversity.org/appendices/claude-and-chatgpt-2/appendix-versions-and-pull-requests/).
 6. **Optional: you repeat the job in ChatGPT.** We recommend doing all the work in Claude. If you want practice in a second app, ChatGPT doesn't work on your folder, so you attach the files the job needs (or a zip of them), give it the same job, save its result into `work/` too, and compare the two.
@@ -281,22 +285,26 @@ The 27 steps fall into six milestones, which follow the book's sections. Each st
 
 | Milestone | Steps | Book | Estimated time | What you can do at the end |
 | --- | --- | --- | --- | --- |
-| 1. Hand over whole jobs | 1 to 7 | Claude and ChatGPT 2.0 | 39 to 48 hours | Hand an AI a whole job in either app, get finished work back, check it, and share one setup safely with a team |
+| 1. Hand over whole jobs | 1 to 7 | Claude and ChatGPT 2.0 | 35 to 43 hours | Hand an AI a whole job in either app, get finished work back, check it, and share one setup safely with a team |
 | 2. The big picture and how AI works | 8 to 12 | The opening pages (The Five Horizons, Preface, How to Use This Book, Roadmaps, The FDE 2027 Master Plan, From Skills to Income), Part 0 | 18 to 24 hours | Explain where AI work is going, why AI can sound right and be wrong, and how to use the 4Ds and your own judgment. Ready for PCAO-F's Basic Concepts exam, which tests Claude and ChatGPT 2.0, The Five Horizons, the Preface and Part 0 |
-| 3. Describe an AI Worker | 13 to 16 | Part I | 20 to 26 hours | Describe an AI Worker as a role, in a Role Contract, and say what a company must own |
+| 3. Describe an AI Worker | 13 to 16 | Part I | 21 to 27 hours | Describe an AI Worker as a role, in a Role Contract, and say what a company must own |
 | 4. Set it up before it starts | 17 to 20 | Part II, chapters 5 to 8 | 24 to 32 hours | Brief it, agree its checks first, set its limits, and give it one official source of knowledge |
 | 5. Run, govern and fix | 21 to 23 | Part II, chapters 9 to 11 | 20 to 26 hours | Run work without you, govern it, fix it when it fails, and use the method outside receivables |
 | 6. Prove it | 24 to 27 | Part II capstone, Appendix C and its two sample exams | 35 to 46 hours | Show one complete delegated job, from brief to checked result, revise your weakest exam domains, and meet the sample exam's readiness gate. Ready for PCAO-F |
 
-The whole bootcamp takes about 158 to 206 hours: for example, about 10 hours a week for four to five months. If you already use AI at work, the [fast track](#fast-track-for-experienced-professionals) cuts the reading. At the end of milestones 1, 3, 4, 5 and 6 (steps 7, 16, 20, 23 and 24) you record a short **project defence**: a few minutes of you explaining your own work, in your own words ([SUBMITTING.md](SUBMITTING.md#10-defend-your-work)). It is how you show that you, not just the AI, understand the work.
+The whole bootcamp takes about 155 to 202 hours: for example, about 10 hours a week for four to five months. If you already use AI at work, the [fast track](#fast-track-for-experienced-professionals) cuts the reading. At the end of milestones 1, 3, 4, 5 and 6 (steps 7, 16, 20, 23 and 24) you record a short **project defence**: a few minutes of you explaining your own work, in your own words ([SUBMITTING.md](SUBMITTING.md#10-defend-your-work)). It is how you show that you, not just the AI, understand the work.
 
-**Three levels along the way.** The milestones group into three levels, so you have a complete, useful capability long before the end. They are this bootcamp's own markers of progress, not extra certifications:
+**Three finish lines.** The milestones group into three levels, and each one is a **finish line**: a real place to stop, or to pause for a few months, with a complete, useful capability and finished work to show for it. You don't have to commit to 200 hours on day one; commit to the first finish line. The levels are this bootcamp's own markers of progress, not extra certifications.
 
-| Level | Steps | What you can do |
-| --- | --- | --- |
-| AI Work Practitioner | 1 to 12 | Use AI to complete and check professional work, and explain why it can be wrong |
-| AI Worker Designer | 13 to 20 | Define, set up and govern an AI Worker |
-| AI Worker Manager | 21 to 27 | Manage recurring work, diagnose failures, prove outcomes, and get exam-ready |
+| Finish line | Steps | Hours from the start | What you can do | What you leave with | How it is confirmed |
+| --- | --- | --- | --- | --- | --- |
+| 1. AI Work Practitioner | 1 to 12 | about 55 to 71 | Use AI to complete and check professional work, and explain why it can be wrong | Checked deliverables from whole jobs (payment matches, a sheet, a memo, slides, a bank summary, a month-end report), your judgment notes, and the book's Basic Concepts sample exam sat | Steps 1 to 12 passed, with the step 7 defence |
+| 2. AI Worker Designer | 13 to 20 | about 100 to 130 | Define, set up and govern an AI Worker | The Receivables Worker's Role Contract, brief, review contract, Authority Envelope and approved knowledge, each tested | Steps 13 to 20 passed, with the step 16 and 20 defences |
+| 3. AI Worker Manager | 21 to 27 | about 155 to 202 | Manage recurring work, diagnose failures, prove outcomes, and get exam-ready | A job that runs without you, its Governance Record, a diagnosed failure, a job from another field done with the same method (step 23's transfer challenge), the capstone with its changed-data check, and your exam readiness record | Steps 21 to 27 passed, with the step 23 and 24 defences and the changed-data check |
+
+Before the first finish line there is a **first win**: after step 2, about 10 to 15 hours in, you have handed an AI a whole job, checked it against its sources and made three deliverables from it. Step 02 ends with a 🎉 note that says so. It is not a level, just proof early on that the work pays off.
+
+Each finish line's last step (12, 20 and 27) ends with a 🏁 note that says what you have reached and how to pause well. If you stop at a finish line and come back later, sync your fork first (Step 01, instruction 1) and re-read the last step's `NOTES.md` before you go on.
 
 **Less help as you go.** The prompts thin out on purpose, because copying a good prompt is not the same as being able to delegate:
 
@@ -313,17 +321,17 @@ The whole bootcamp takes about 158 to 206 hours: for example, about 10 hours a w
 
 If you already use an AI app in your work every week, and you pass all seven checks in [Step 00](step-00-readiness-check/) at the first try, you may take the fast track. It changes how much you read, not what you build or how you are graded:
 
-- **Test first, then read what you missed.** In steps 1 to 23, do the book's Check yourself round on your own *before* the reading. If you score 80 percent or better in every domain, read only the sections behind the questions you missed, then go straight to the work. If any domain is under 80 percent, read the step's lessons in full and do the round again at the end, as everyone does.
+- **Test first, then read what you missed.** In steps 1 to 23 (all but step 8, which has no round), do the book's Check yourself round on your own *before* the reading. If you score 80 percent or better in every domain, read only the sections behind the questions you missed, then go straight to the work. If any domain is under 80 percent, read the step's lessons in full and do the round again at the end, as everyone does.
 - **Shorter steps 9 to 11.** When that first round is 80 percent or better in every domain, do only the instructions that hold the evidence the [CCAO-F skills map](docs/ccao-f-skills-map.md) relies on: step 9, instructions 1, 7, 10 and 11; step 10, instructions 1, 4, 5 and 7; step 11, instructions 1 to 4, 6 and 7. Checklist items that belong only to the instructions you skipped don't apply.
 - **Everything else stays.** Every other instruction, deliverable and check, the practice questions, the defences, the capstone, the changed-data check and steps 25 to 27 are the same for everyone.
 
-Write `Fast track` and your first-round scores at the top of each step's `NOTES.md`, so the grader knows which route you took. We estimate the fast track at about 127 to 167 hours. It is new, so log your hours honestly: they will tell us how much it really saves.
+Write `Fast track` and your first-round scores at the top of each step's `NOTES.md`, so the grader knows which route you took. We estimate the fast track at about 124 to 163 hours. It is new, so log your hours honestly: they will tell us how much it really saves.
 
 ### What this bootcamp practises for CCAO-F
 
 This bootcamp is hands-on preparation, not a copy of the exam. Use [Appendix C](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/) and Anthropic's official [CCAO-F exam guide, version 1.1](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946609/Claude_Certified_Associate_-_Foundations_Exam_Guide_Updated_Dec_7.pdf) (effective 7 December 2026) for the exam itself, and this map to find where you practised each of its six areas, called domains. The **[skill-by-skill map](docs/ccao-f-skills-map.md)** goes further: for each of the guide's 21 skills, the step and instruction where you practise it, the file that proves it, and how it is assessed.
 
-Doing the work and passing a timed exam are two different skills, so the bootcamp trains both. Every step from 1 to 27 ends with **practice questions** written in the CCAO-F 1.1 style (10 to 15 a step, enough to cover what the step teaches, 329 in all, spread across the six domains in about the exam's weights), each with its answer, its exam domain and the book section to read if you miss it. Every step from 1 to 23 asks you to do the book's **Check yourself** round on your own and record your score in each domain. Three exam-preparation steps then work through the book's [Appendix C](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/) and its two sample exams. [Step 25](step-25-know-the-exam/) teaches the exams and how their questions think, checks you have done each practice task the guide asks for in Claude, and measures your starting point with the [Basic Concepts sample exam](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/basic-sample-exam/) and a first sitting of the [PCAO-F sample exam](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/sample-exam/). [Step 26](step-26-revise-weak-domains/) revises your weakest domains skill by skill, with practice questions whose keys you check against the book, a timed pace drill, and a live drill of Claude's features (choosing the right one for a job, and finding which layer of a project changed an answer). [Step 27](step-27-timed-practice/) has you sit the sample exam until you meet its readiness gate (two sittings in a row at 85 percent or better, with no domain under 75 percent). Because those sittings reuse the same questions, it ends with two 70-question mocks built to the CCAO-F 1.1 guide's own domains and weights, on questions you have never seen, before you decide which exam to book.
+Doing the work and passing a timed exam are two different skills, so the bootcamp trains both. Every step from 1 to 27 ends with **practice questions** written in the CCAO-F 1.1 style (10 to 17 a step, enough to cover what the step teaches, 345 in all, spread across the six domains in about the exam's weights), each with its answer, its exam domain and the book section to read if you miss it. Every step from 1 to 23 except step 8 asks you to do the book's **Check yourself** round on your own and record your score in each domain. Three exam-preparation steps then work through the book's [Appendix C](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/) and its two sample exams. [Step 25](step-25-know-the-exam/) teaches the exams and how their questions think, checks you have done each practice task the guide asks for in Claude, and measures your starting point with the [Basic Concepts sample exam](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/basic-sample-exam/) and a first sitting of the [PCAO-F sample exam](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/sample-exam/). [Step 26](step-26-revise-weak-domains/) revises your weakest domains skill by skill, with practice questions whose keys you check against the book, a timed pace drill, and a live drill of Claude's features (choosing the right one for a job, and finding which layer of a project changed an answer). [Step 27](step-27-timed-practice/) has you sit the sample exam until you meet its readiness gate (two sittings in a row at 85 percent or better, with no domain under 75 percent). Because those sittings reuse the same questions, it ends with two 70-question mocks built to the CCAO-F 1.1 guide's own domains and weights, on questions you have never seen, before you decide which exam to book.
 
 | CCAO-F domain | Weight | Main steps | Also in |
 | --- | --- | --- | --- |
@@ -364,7 +372,7 @@ These are four different things. Finishing the bootcamp doesn't give you any cer
 2. **Open your Claude project's main chat** for the step, and read Copperleaf's ask.
 3. **Do the job with Claude**, pasting the step's prompts one at a time. Read what Claude plans before you let it start.
 4. **Check the result** before you keep it, using the step's checks.
-5. **Answer the practice questions:** 10 to 15 short work scenarios in the style of the CCAO-F 1.1 exam. Answer them all on your own, without AI, then open the answers at the end, which name the book section to read for any you miss.
+5. **Answer the practice questions:** 10 to 17 short work scenarios in the style of the CCAO-F 1.1 exam. Answer them all on your own, without AI, then open the answers at the end, which name the book section to read for any you miss.
 6. **Optional: repeat it in ChatGPT** and compare the two. Skip it if you are working only in Claude, as we recommend.
 7. **Keep it:** read the changes in GitHub Desktop, then commit, tag and push them yourself. Claude never does this for you.
 

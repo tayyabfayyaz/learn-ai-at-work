@@ -10,6 +10,10 @@ Decide what the Receivables Worker should and should not do, and what may never 
 
 > 🧭 **Your prompts in this step: Construct.** For each task, the step says what your prompt must ask for. Write the prompt yourself first, then open the example under it, compare, and use whichever is better. Every good prompt here names its files, the as-of date where it matters, where to save, and ends with *never commit or push*; anything that drafts for a customer adds *draft only, send nothing*. Keep the prompts you wrote in `NOTES.md`.
 
+> 🎯 **The AI skill in this step:** deciding which uses of AI are appropriate, which data must never go in, and who owns, approves and signs. Copperleaf is only the material you practise on.
+>
+> **Copperleaf facts for this step:** the date is Monday 2 November 2026. The policy is `copperleaf/policies/credit-and-collections-policy.md`, and Copperleaf's people are Amira (Owner), Rosa (Finance Manager) and Ben (Credit Controller).
+
 ## Learn first
 
 Read these in [The AI Agent Factory](https://agentfactory.panaversity.org/) before you start:
@@ -172,6 +176,26 @@ Add a "Re-check" line at the end of `governance-record.md`: when it is reviewed 
 - [ ] **Every concept has an owner** and a takedown path that reaches every copy.
 - [ ] **Every outward output has a signer,** matching policy sections 5.1 and 11.
 - [ ] **The bank policy claims only what's true,** sentence by sentence.
+
+### Good, weak and failed: compare your own work
+
+These examples are made up. Compare your own `governance-record.md` and `ai-policy-for-the-bank.md` with them before you tick the boxes above.
+
+**A rated use in the Governance Record:**
+
+| | What it says | Why |
+| --- | --- | --- |
+| ✅ Good | "Drafting reminder emails from the approved templates: **appropriate with review**. Deciding factor: the email leaves the company, so a person reads and sends each one (policy 5.3). Data: customer name, invoice and amount only, in the company's Claude project." | A rating, the one fact that decided it, the control that follows, and the data the use needs and no more |
+| ⚠️ Weak | "Reminders: OK." | No rating from the five screens and no deciding factor, so nobody can check the judgment |
+| ❌ Failed | "Appropriate, because the AI is accurate." | Accuracy doesn't decide whether a use is appropriate; who it reaches, and what data it needs, do |
+
+**A sentence of the policy for the bank:**
+
+| | The sentence | Why |
+| --- | --- | --- |
+| ✅ Good | "A person reads and sends every message to a customer; no AI tool sends one by itself." | True, and you can show the bank the rule and the setting behind it |
+| ⚠️ Weak | "We use AI responsibly." | Not false, but it tells the bank nothing it could check |
+| ❌ Failed | "Our AI tools never make mistakes, and customer data never leaves our office." | Two claims that aren't true. The bank will rely on every sentence |
 
 ## Practice questions
 

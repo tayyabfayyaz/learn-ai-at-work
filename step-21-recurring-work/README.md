@@ -12,6 +12,10 @@ Decide which receivables work should run without you, and govern it. You set up 
 
 > 🆓 **On the free route:** you have no cloud project, so skip everything marked *cloud run only*: the pushes, the scheduled task, the branch reviews and the Check it item about branches. Run each job by hand at its trigger (Monday 7:00, and when you create the inbox file) in an ordinary chat, with the files its job sheet names attached. Save each result in `work/runs/` and mark both runs **simulated**. Where the step says "committed and pushed before the runs", committed is enough. Everything else in the step works as written.
 
+> 🎯 **The AI skill in this step:** deciding which work runs without you, on a schedule or a trigger, and governing it: its inputs, its limits and the person who checks it. Copperleaf is only the material you practise on.
+>
+> **Copperleaf facts for this step:** the date is Monday 2 November 2026, and the unmatched payment in instruction 6 arrives on Tuesday 3 November. The policy is `copperleaf/policies/credit-and-collections-policy.md`. Your checked figures are in `step-02-three-deliverables/work/claude/figures.csv`. If your step 02 figures didn't pass their checks, use the checked copy in [`step-03-behind-the-screen/start/figures.csv`](../step-03-behind-the-screen/start/figures.csv) instead, and say so in `NOTES.md`.
+
 ## Learn first
 
 Read these in [The AI Agent Factory](https://agentfactory.panaversity.org/) before you start:

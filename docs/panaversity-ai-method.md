@@ -42,7 +42,7 @@ You don't need every part of the method on day one. In [Step 00](../step-00-read
 
 1. Read Copperleaf's ask and say in one sentence what "done" means.
 2. Fork and clone the repo, and link the folder to a Claude project that is told never to commit or push.
-3. In one thread, paste the step's prompt: it is your brief.
+3. In the project's main chat, paste the step's prompt: it is your brief. The coordinator starts a thread for the job and reports back; open the thread to read its full result.
 4. Check the result yourself, as the step's **Check it** section shows.
 5. Read the changes in GitHub Desktop, then commit, tag and push them yourself.
 
@@ -60,7 +60,7 @@ In step 2 you improve a doc yourself and with Claude, and in step 4 you add the 
 | **Push** | Sending your commits from your computer up to GitHub |
 | **Tag** | A name on one commit, such as `step-04-done`, that marks a finished step for the grader |
 | **Branch** | A separate line of work, so changes don't touch the main version until they are ready |
-| **Claude project** | A workspace in Claude with its own files, instructions and threads (separate conversations) |
+| **Claude project** | A workspace in Claude with its own files and instructions, a coordinator you brief in its main chat, and the threads (separate working sessions) it starts for each job |
 | **Markdown** | Plain text with simple marks, such as # for a heading, that shows as formatted text |
 | **CSV** | Table data saved as plain text: one row per line, with commas between the columns |
 | **Check** | A pass-or-fail test the work must pass, such as "every total matches Copperleaf's files" |
@@ -208,7 +208,7 @@ Here is [step 1](../step-01-first-whole-job/README.md), the first whole job, thr
 
 ## A prompt for anything you write
 
-Paste this into the step's thread when a deliverable is ready, before you commit it:
+Paste this into your project's main chat (or into the step's thread, to reach it directly) when a deliverable is ready, before you commit it:
 
 ```text
 Before I keep this, check every figure and fact in it against Copperleaf's files and list any that don't match. Then grade it out of 10 in three areas: accuracy, quality, and how easy it is for the reader to understand. Give the evidence for each grade. A wrong figure counts for more than any grade. Improve it in small rounds until every check passes and each area reaches 9.5, for at most three rounds, and then list anything still open and anything you couldn't check. Never commit or push.
